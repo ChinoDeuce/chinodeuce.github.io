@@ -27,8 +27,8 @@ export function R2TokenHelp({ bucket }: { bucket: string }) {
  */
 function githubTokenUrl(repo: string): string {
   const params = new URLSearchParams({
-    name: "servenupphotos pipeline",
-    description: "Opens pull requests with photo JSON from the servenupphotos pipeline.",
+    name: "cdvisuals pipeline",
+    description: "Opens pull requests with photo JSON from the cdvisuals pipeline.",
     contents: "write",
     pull_requests: "write",
     actions: "read",

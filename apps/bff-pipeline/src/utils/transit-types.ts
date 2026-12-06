@@ -56,7 +56,7 @@ const MAX_LINES = 40;
 export const MAX_STATIONS = 15;
 
 /** The pipeline's name, sent to every transit server. */
-export const USER_AGENT = "servenupphotos-pipeline";
+export const USER_AGENT = "cdvisuals-pipeline";
 
 /** Thrown for a way of travelling with no mapped lines, such as a walk, or one not picked yet. */
 export class NoKindError extends Error {
