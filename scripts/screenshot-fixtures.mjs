@@ -1,6 +1,6 @@
 // Sample answers for the pipeline's /api routes, so `pnpm shot pipeline …` can show every page
-// without the Go backend, R2 or GitHub. They're built from the committed portfolio data in
-// apps/portfolio/src/data, so they keep up with the photo JSON's fields on their own, plus one
+// without the Go backend, R2 or GitHub. They're built from the sample photo data in
+// scripts/fixtures/sample-data (the old portfolio's photos), so they keep up with the photo JSON's fields on their own, plus one
 // "Add photo data" pull request that adds a photo, an album and a tag.
 //
 // Each key is "METHOD /api/path" (no query string). A value is the JSON body to answer with, or a

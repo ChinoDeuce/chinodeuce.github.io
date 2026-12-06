@@ -65,7 +65,7 @@ const baseSmartAlbums = readFolder("smart-albums", "SMARTALBUMS");
 
 const baseAlbumLayouts = readFolder("album-layouts", "ALBUMLAYOUTS");
 
-// No committed photo has an unedited original yet; the open pull request adds one.
+// No sample photo has an unedited original yet; the open pull request adds one.
 const headOriginals = [sampleOriginal];
 
 const headAlbums = [...baseAlbums, added.album];
