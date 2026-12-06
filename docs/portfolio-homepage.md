@@ -20,4 +20,4 @@ Only the showing photo and the ones on either side of it are on the page: the on
 
 ## Home link
 
-Every other page shows the site's name, **Serven Up Photos**, in small text at its top left above its title, linking back here (`components/site-home-link.tsx`). On the Map and Color pages it's inside the floating title box. It's also the first item in the site menu, above the view links, and closes the menu when clicked. The homepage itself leaves it out, since its big title is the same name.
+Every other page shows the site's name, **CDVisuals**, in small text at its top left above its title, linking back here (`components/site-home-link.tsx`). On the Map and Color pages it's inside the floating title box. It's also the first item in the site menu, above the view links, and closes the menu when clicked. The homepage itself leaves it out, since its big title is the same name.

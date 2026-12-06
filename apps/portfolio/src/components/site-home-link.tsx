@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { cn } from "@servenup/shared/utils/utils";
 
 /**
- * The site's name, "Serven Up Photos", as a small link back to the homepage, shown at the top left
+ * The site's name, "CDVisuals", as a small link back to the homepage, shown at the top left
  * of every page above its title and at the top of the site menu.
  */
 export function SiteHomeLink({
@@ -22,7 +22,7 @@ export function SiteHomeLink({
         className,
       )}
     >
-      Serven Up Photos
+      CDVisuals
     </Link>
   );
 }

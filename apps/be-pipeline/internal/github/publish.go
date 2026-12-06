@@ -26,7 +26,7 @@ const BranchPrefix = "photo-data/"
 // opens when none is open.
 const PullRequestTitle = "Add photo data"
 
-const pullRequestBody = "Photo data saved from the servenupphotos pipeline. " +
+const pullRequestBody = "Photo data saved from the cdvisuals pipeline. " +
 	"Each Commit adds the photo data saved since the last one to this pull request, until it is merged or closed."
 
 // Photo is one photo's data to publish.
