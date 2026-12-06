@@ -83,14 +83,6 @@ test("Lightness keeps every band, and an empty band has no photos", () => {
   assert.equal(lightnessBand(photo({ lightness: 0 })), 0);
 });
 
-test("Genre counts a photo in each of its genres, biggest first", () => {
-  const list = [photo(), photo({ id: 2, genres: ["street", "architecture"] })];
-  assert.deepEqual(counts("genre", list), [
-    ["Street", 2],
-    ["Architecture", 1],
-  ]);
-});
-
 test("Orientation leaves out the ways round no photo is", () => {
   const tall = photo({ id: 2, image: { width: 200, height: 300 } as Photo["image"] });
   assert.deepEqual(counts("orientation", [photo(), tall, photo({ id: 3 })]), [

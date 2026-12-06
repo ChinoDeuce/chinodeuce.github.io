@@ -2,6 +2,8 @@
 # files, which otherwise make up most hits for words like "tags". Git and the apps still use them,
 # and a search that names the folder, such as `rg tags apps/portfolio/src/data`, still reads them.
 apps/portfolio/src/data/
+# The screenshot fixtures' sample photo data, the same kind of JSON as the data folder.
+scripts/fixtures/sample-data/
 # Generated or lock files that match most searches for route or package names without being the
 # code to change: the router's route tree (made by Vite) and pnpm's lockfile.
 apps/client-pipeline/src/routeTree.gen.ts
