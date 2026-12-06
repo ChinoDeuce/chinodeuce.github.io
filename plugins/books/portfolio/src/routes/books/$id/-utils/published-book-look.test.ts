@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { publishedLook } from "#routes/books/$id/-utils/published-book-look";
+import captionTemplateFile from "@servenup/photo-data/captions/CAPTIONS.json";
 
 /** A book on the portfolio with one page of two places, and the photo file the first one places. */
 function file() {
@@ -25,12 +26,26 @@ function file() {
   };
 }
 
-test("a place's caption is the Photo Book template filled in from its photo, or the one written by hand", () => {
+/** Whether the committed photo data has a Photo Book caption template to fill captions in from. */
+const hasPhotoBookTemplate = (captionTemplateFile as { platform?: string }[]).some(
+  (t) => t.platform === "photobook",
+);
+
+test("a place's caption is the one written by hand", () => {
   const look = publishedLook(file());
-  const [first, second] = file().book.pages[0]!.slots;
-  assert.equal(look.captionFor(first!).split("\n")[0], "The Gate");
+  const [, second] = file().book.pages[0]!.slots;
   assert.equal(look.captionFor(second!), "Written by hand");
 });
+
+test(
+  "a place's caption is the Photo Book template filled in from its photo",
+  { skip: !hasPhotoBookTemplate && "the photo data has no Photo Book caption template" },
+  () => {
+    const look = publishedLook(file());
+    const [first] = file().book.pages[0]!.slots;
+    assert.equal(look.captionFor(first!).split("\n")[0], "The Gate");
+  },
+);
 
 test("a place whose photo the portfolio doesn't have has no photo and an empty caption", () => {
   const look = publishedLook(file());

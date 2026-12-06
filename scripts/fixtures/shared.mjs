@@ -1,6 +1,6 @@
-// What every area's sample answers share: the committed portfolio data, the one open "Add photo
+// What every area's sample answers share: the sample photo data, the one open "Add photo
 // data" pull request that adds a photo, an album and a tag, and the builders for their files.
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 
 export const root = path.resolve(import.meta.dirname, "../..");
@@ -24,9 +24,17 @@ export const PULL_REQUEST = {
 export const fileUrl = (filePath, branch = BASE_BRANCH) =>
   `https://github.com/${REPO}/blob/${branch}/${filePath}`;
 
-/** Every JSON file in a data folder except the combined one, as { path, data }. */
+/**
+ * The sample photo data the fixtures are built from, laid out like the data folder: the old
+ * portfolio's photos, kept here so screenshots have something to show while the real data folder
+ * starts empty. Every file still answers with its path in FOLDER.
+ */
+const SAMPLE_DATA = "scripts/fixtures/sample-data";
+
+/** Every JSON file in a folder of the sample data except the combined one, as { path, data }. */
 export function readFolder(kind, combined) {
-  const dir = path.join(root, FOLDER, kind);
+  const dir = path.join(root, SAMPLE_DATA, kind);
+  if (!existsSync(dir)) return [];
   return (
     readdirSync(dir)
       // A place's area sits next to it as <id>.geo.json, which isn't an entry of its own.
@@ -53,13 +61,13 @@ function listing(files, id) {
   return files.filter(({ data }) => (data.photos ?? []).includes(id)).map(({ data }) => data.id);
 }
 
-/** The committed places-photos files: each photo's places (plugins/places/docs/a-photos-places.md). */
+/** The sample places-photos files: each photo's places (plugins/places/docs/a-photos-places.md). */
 export const basePhotoPlaces = readFolder("places-photos", "PLACESPHOTOS");
 
-/** The committed lenses-photos files: each photo's custom lens (plugins/lenses/docs/README.md). */
+/** The sample lenses-photos files: each photo's custom lens (plugins/lenses/docs/README.md). */
 export const basePhotoLenses = readFolder("lenses-photos", "LENSESPHOTOS");
 
-/** The committed site-spotlight files: each photo's spotlight focus points (plugins/site-spotlight/docs/README.md). */
+/** The sample site-spotlight files: each photo's spotlight focus points (plugins/site-spotlight/docs/README.md). */
 export const basePhotoSpotlights = readFolder("site-spotlight", "SITESPOTLIGHT");
 
 /** The spotlight focus points of the photo with id, from its site-spotlight file, or null. */
@@ -78,7 +86,7 @@ function placesOf(id) {
 }
 
 /**
- * The committed photo files, each with its albums, tags and genres from the album, tag and genre
+ * The sample photo files, each with its albums, tags and genres from the album, tag and genre
  * files that list it (plugins/genres/docs/README.md#on-a-photo), its places from its places-photos file, its custom
  * lens from its lenses-photos file and its spotlight focus points from its site-spotlight file, as the
  * backend answers with them.
@@ -100,7 +108,7 @@ export const basePlaces = readFolder("places", "PLACES");
 
 export const baseLocalizations = readFolder("localizations", "LOCALIZATIONS");
 
-/** A photo the pull request adds, made from the first committed photo with its own name and key. */
+/** A photo the pull request adds, made from the first sample photo with its own name and key. */
 function newPhoto() {
   const stem = "a1b2c3d4e5f6-dscf3104";
   const images = Object.fromEntries(

@@ -61,7 +61,7 @@ pnpm shot pipeline /in-flight --script steps.mjs   # export default async ({ pag
 pnpm shot pipeline /albums --fixtures mine.mjs     # export default (fixtures) => ({ ...fixtures, "GET /api/organize": … })
 ```
 
-It answers the pipeline's `/api` from `scripts/screenshot-fixtures.mjs`, which merges `scripts/fixtures/<area>.mjs` (built from the committed portfolio data plus one open pull request), draws placeholders for R2 photos and a plain map background, and warns about any `/api` request without a fixture. Add a fixture there for new endpoints.
+It answers the pipeline's `/api` from `scripts/screenshot-fixtures.mjs`, which merges `scripts/fixtures/<area>.mjs` (built from the sample photo data in `scripts/fixtures/sample-data/` plus one open pull request), draws placeholders for R2 photos and a plain map background, and warns about any `/api` request without a fixture. Add a fixture there for new endpoints.
 
 Take as few as show the change: one desktop screenshot, plus mobile only when the layout changes and dark only when colors change. One screenshot per state the user asked about, not per step.
 

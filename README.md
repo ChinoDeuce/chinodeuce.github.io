@@ -100,7 +100,7 @@ cd <your-repo>
 
 ### 2. Start with empty photo data
 
-The committed data in `apps/portfolio/src/data/` is this site's own photos. Replace it with empty lists (each kind's combined file has to exist, even when it's empty, for the portfolio to build):
+The committed data in `apps/portfolio/src/data/` starts empty: each kind's combined file is an empty list, which has to exist for the portfolio to build. If your clone has photo data in it, this empties it again:
 
 ```sh
 find apps/portfolio/src/data -mindepth 2 -name '*.json' -delete
@@ -117,7 +117,7 @@ fs.writeFileSync(`${dir}/trips-lines/TRIPLINES.geo.json`, `{ "type": "FeatureCol
 git add -A && git commit -m "Start with empty photo data" && git push
 ```
 
-`scripts/data-kinds.json` lists every kind of data file, and `apps/portfolio/src/data/package.json` stays. If you've deleted the Trips plugin, leave out the two `trips-lines` lines. A few unit tests read the committed genre and caption data, so `pnpm test` names them if you run it now; fix or delete those tests.
+`scripts/data-kinds.json` lists every kind of data file, and `apps/portfolio/src/data/package.json` stays. If you've deleted the Trips plugin, leave out the two `trips-lines` lines. The screenshot fixtures read their own sample data in `scripts/fixtures/sample-data/`, so they don't need these files.
 
 ### 3. Choose your plugins (optional)
 
@@ -290,7 +290,7 @@ Changing a `package.json`, `pnpm-lock.yaml`, `go.mod` or `vite.config.ts` rebuil
 
 ### Screenshots
 
-`pnpm shot <portfolio|pipeline> <path>` starts the app's Vite dev server, opens the page in headless Chromium and saves a PNG in `screenshots/` (git-ignored). The pipeline's `/api` requests are answered from sample data in `scripts/screenshot-fixtures.mjs`, built from the committed portfolio data plus one open **Add photo data** pull request, so no Go backend, R2 or GitHub is needed. Photos on the R2 CDN are drawn as placeholders and the map gets a plain background. Options are listed at the top of `scripts/screenshot.mjs`: `--mobile`, `--dark`, `--full`, `--out <dir>`, `--fixtures <file>` to change an answer, `--script <file>` to click around and take several, and `--live` to use the real BFF instead.
+`pnpm shot <portfolio|pipeline> <path>` starts the app's Vite dev server, opens the page in headless Chromium and saves a PNG in `screenshots/` (git-ignored). The pipeline's `/api` requests are answered from sample data in `scripts/screenshot-fixtures.mjs`, built from the sample photo data in `scripts/fixtures/sample-data/` plus one open **Add photo data** pull request, so no Go backend, R2 or GitHub is needed. Photos on the R2 CDN are drawn as placeholders and the map gets a plain background. Options are listed at the top of `scripts/screenshot.mjs`: `--mobile`, `--dark`, `--full`, `--out <dir>`, `--fixtures <file>` to change an answer, `--script <file>` to click around and take several, and `--live` to use the real BFF instead.
 
 > **Frontend analogy:** it's Storybook for whole pages: the real components, fed canned API responses, so a page can be shown in any state without the services behind it.
 
