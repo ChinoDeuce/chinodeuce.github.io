@@ -1,0 +1,261 @@
+{
+  "title": "Waveny Ducks",
+  "comment": null,
+  "id": 78,
+  "file": "IMG_0996.jpg",
+  "addedDate": "2026-10-23T19:01:30Z",
+  "camera": "Canon EOS Rebel T6i",
+  "lens": "EF-S18-135mm f/3.5-5.6 IS STM",
+  "aperture": 5.6,
+  "exposure": "1/800",
+  "iso": 400,
+  "focalLength": 135,
+  "gpsPosition": "41 deg 7' 18.93\" N, 73 deg 29' 15.81\" W",
+  "customGpsPosition": null,
+  "createDate": "2017:09:02 11:36:48",
+  "customCreateDate": null,
+  "placeName": "waveny-park",
+  "customCity": null,
+  "customState": null,
+  "customCountry": null,
+  "country": "United States of America",
+  "state": "Connecticut",
+  "city": "New Canaan",
+  "width": 6000,
+  "height": 3307,
+  "images": {
+    "full": "https://cdn.servenupphotos.net/photos/609c39b11ca0-img-0996.jpg",
+    "key": "photos/609c39b11ca0-img-0996.jpg",
+    "xlarge": "https://cdn.servenupphotos.net/photos/609c39b11ca0-img-0996-xlarge.webp",
+    "large": "https://cdn.servenupphotos.net/photos/609c39b11ca0-img-0996-large.webp",
+    "medium": "https://cdn.servenupphotos.net/photos/609c39b11ca0-img-0996-medium.webp",
+    "small": "https://cdn.servenupphotos.net/photos/609c39b11ca0-img-0996-small.webp",
+    "xsmall": "https://cdn.servenupphotos.net/photos/609c39b11ca0-img-0996-xsmall.webp",
+    "preview": "https://cdn.servenupphotos.net/photos/609c39b11ca0-img-0996-preview.webp",
+    "thumbnail": "https://cdn.servenupphotos.net/photos/609c39b11ca0-img-0996-thumbnail.webp?crop=1843,674,2633",
+    "thumbnailpreview": "https://cdn.servenupphotos.net/photos/609c39b11ca0-img-0996-thumbnailpreview.webp?crop=1843,674,2633",
+    "thumbnailcrop": {
+      "x": 1843,
+      "y": 674,
+      "size": 2633,
+      "outputSize": 500
+    }
+  },
+  "isSocialMediaEligible": false,
+  "websiteSpotlight": null,
+  "exifOriginals": {},
+  "manualAperture": false,
+  "spotlightZones": [],
+  "socialPosts": [],
+  "reEdit": {
+    "reason": "Crop to 16:9",
+    "date": "2026-11-15"
+  },
+  "colors": {
+    "average": {
+      "hex": "#292c1e",
+      "lab": {
+        "l": 17.16,
+        "a": -4.09,
+        "b": 8.22
+      },
+      "hcl": {
+        "h": 116.43,
+        "c": 9.18,
+        "l": 17.16
+      }
+    },
+    "buckets": [
+      {
+        "name": "red",
+        "hex": "#ff0000",
+        "share": 0.0002
+      },
+      {
+        "name": "orange",
+        "hex": "#ff8000",
+        "share": 0.0032
+      },
+      {
+        "name": "yellow",
+        "hex": "#ffff00",
+        "share": 0.0793
+      },
+      {
+        "name": "chartreuse",
+        "hex": "#80ff00",
+        "share": 0.1151
+      },
+      {
+        "name": "green",
+        "hex": "#00ff00",
+        "share": 0.0194
+      },
+      {
+        "name": "spring green",
+        "hex": "#00ff80",
+        "share": 0.001
+      },
+      {
+        "name": "cyan",
+        "hex": "#00ffff",
+        "share": 0
+      },
+      {
+        "name": "azure",
+        "hex": "#0080ff",
+        "share": 0
+      },
+      {
+        "name": "blue",
+        "hex": "#0000ff",
+        "share": 0.0001
+      },
+      {
+        "name": "violet",
+        "hex": "#8000ff",
+        "share": 0
+      },
+      {
+        "name": "magenta",
+        "hex": "#ff00ff",
+        "share": 0
+      },
+      {
+        "name": "rose",
+        "hex": "#ff0080",
+        "share": 0
+      }
+    ],
+    "neutrals": {
+      "share": 0.7818,
+      "histogram": [
+        {
+          "from": 0,
+          "to": 5,
+          "hex": "#090909",
+          "share": 0.1553
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "hex": "#171717",
+          "share": 0.1658
+        },
+        {
+          "from": 10,
+          "to": 15,
+          "hex": "#212121",
+          "share": 0.1866
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "hex": "#2b2b2b",
+          "share": 0.1527
+        },
+        {
+          "from": 20,
+          "to": 25,
+          "hex": "#363636",
+          "share": 0.0388
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "hex": "#414141",
+          "share": 0.0265
+        },
+        {
+          "from": 30,
+          "to": 35,
+          "hex": "#4c4c4c",
+          "share": 0.0156
+        },
+        {
+          "from": 35,
+          "to": 40,
+          "hex": "#585858",
+          "share": 0.011
+        },
+        {
+          "from": 40,
+          "to": 45,
+          "hex": "#646464",
+          "share": 0.0071
+        },
+        {
+          "from": 45,
+          "to": 50,
+          "hex": "#717171",
+          "share": 0.0055
+        },
+        {
+          "from": 50,
+          "to": 55,
+          "hex": "#7d7d7d",
+          "share": 0.005
+        },
+        {
+          "from": 55,
+          "to": 60,
+          "hex": "#8a8a8a",
+          "share": 0.0025
+        },
+        {
+          "from": 60,
+          "to": 65,
+          "hex": "#979797",
+          "share": 0.0033
+        },
+        {
+          "from": 65,
+          "to": 70,
+          "hex": "#a4a4a4",
+          "share": 0.0028
+        },
+        {
+          "from": 70,
+          "to": 75,
+          "hex": "#b2b2b2",
+          "share": 0.0017
+        },
+        {
+          "from": 75,
+          "to": 80,
+          "hex": "#bfbfbf",
+          "share": 0.0008
+        },
+        {
+          "from": 80,
+          "to": 85,
+          "hex": "#cdcdcd",
+          "share": 0.0003
+        },
+        {
+          "from": 85,
+          "to": 90,
+          "hex": "#dbdbdb",
+          "share": 0.0001
+        },
+        {
+          "from": 90,
+          "to": 95,
+          "hex": "#e9e9e9",
+          "share": 0
+        },
+        {
+          "from": 95,
+          "to": 100,
+          "hex": "#f8f8f8",
+          "share": 0.0002
+        }
+      ]
+    },
+    "lightness": 17.16,
+    "chroma": 9.78,
+    "peakChroma": 20.5,
+    "samples": 9916
+  },
+  "notes": "Shows ducks; 'ducks' isn't a tag, since only 1 photo has them.\n\nQuality Check (aspect ratio): the Small version is 500 × 275 (1.82:1), not the 16:9 crop for a landscape photo."
+}

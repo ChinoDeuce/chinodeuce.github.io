@@ -1,0 +1,42 @@
+[
+  { "folder": "photos", "all": "ALLPHOTOS.json" },
+  { "folder": "albums", "all": "ALLALBUMS.json" },
+  { "folder": "places", "all": "PLACES.json" },
+  { "folder": "localizations", "all": "LOCALIZATIONS.json" },
+  { "folder": "plugins", "all": "PLUGINS.json" },
+  { "folder": "album-layouts", "all": "ALBUMLAYOUTS.json", "plugin": "album-layouts" },
+  { "folder": "bio", "all": "ALLBIO.json", "plugin": "bio" },
+  { "folder": "books", "all": "BOOKS.json", "plugin": "books" },
+  { "folder": "books-layouts", "all": "BOOKSLAYOUTS.json", "plugin": "books" },
+  { "folder": "camera-overrides", "all": "CAMERAOVERRIDES.json", "plugin": "camera-overrides" },
+  {
+    "folder": "camera-overrides-lenses",
+    "all": "CAMERAOVERRIDESLENSES.json",
+    "plugin": "camera-overrides"
+  },
+  { "folder": "captions", "all": "CAPTIONS.json", "plugin": "captions" },
+  { "folder": "compare", "all": "COMPARE.json", "plugin": "compare" },
+  { "folder": "gear-photos", "all": "GEARPHOTOS.json", "plugin": "gear-photos" },
+  { "folder": "genres", "all": "ALLGENRES.json", "plugin": "genres" },
+  { "folder": "graph", "all": "GRAPH.json", "plugin": "graph" },
+  { "folder": "grid-views", "all": "GRIDVIEWS.json", "plugin": "grid" },
+  { "folder": "instagram", "all": "INSTAGRAM.json", "plugin": "instagram" },
+  {
+    "folder": "instagram-notstored",
+    "all": "INSTAGRAMNOTSTORED.json",
+    "plugin": "instagram"
+  },
+  { "folder": "lenses", "all": "LENSES.json", "plugin": "lenses" },
+  { "folder": "lenses-photos", "all": "LENSESPHOTOS.json", "plugin": "lenses" },
+  { "folder": "likes", "all": "LIKES.json", "plugin": "likes" },
+  { "folder": "metadata-groups", "all": "METADATAGROUPS.json", "plugin": "metadata-groups" },
+  { "folder": "photo-sets", "all": "PHOTOSETS.json", "plugin": "photo-sets" },
+  { "folder": "places-photos", "all": "PLACESPHOTOS.json", "plugin": "places" },
+  { "folder": "raw-vs-edited", "all": "RAWVSEDITED.json", "plugin": "raw-vs-edited" },
+  { "folder": "related-photos", "all": "RELATEDPHOTOS.json", "plugin": "related-photos" },
+  { "folder": "site-spotlight", "all": "SITESPOTLIGHT.json", "plugin": "site-spotlight" },
+  { "folder": "smart-albums", "all": "SMARTALBUMS.json", "plugin": "smart-albums" },
+  { "folder": "tags", "all": "ALLTAGS.json", "plugin": "tags" },
+  { "folder": "trips", "all": "TRIPS.json", "plugin": "trips" },
+  { "folder": "trips-lines", "all": "TRIPSLINES.json", "plugin": "trips" }
+]

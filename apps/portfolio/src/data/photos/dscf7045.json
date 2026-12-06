@@ -1,0 +1,343 @@
+{
+  "title": "Waiting to Cross Cedar St.",
+  "comment": null,
+  "id": 630,
+  "altText": null,
+  "notes": "Quality Check (pixelation): The man in the hoodie and jeans standing on the sidewalk on the left faces the camera.",
+  "file": "DSCF7045.jpg",
+  "addedDate": "2026-11-15T17:15:41Z",
+  "camera": "Fujifilm X-T5",
+  "lens": "XF18-135mmF3.5-5.6R LM OIS WR",
+  "aperture": 5.3,
+  "exposure": "1/125",
+  "iso": 320,
+  "focalLength": 70.2,
+  "gpsPosition": "42 deg 21' 29.52\" N, 71 deg 4' 12.87\" W",
+  "customGpsPosition": null,
+  "createDate": "2026:11:08 10:28:16",
+  "customCreateDate": null,
+  "placeName": "Beacon Hill",
+  "customCity": "Boston",
+  "customState": null,
+  "customCountry": "United States of America",
+  "country": "United States of America",
+  "state": "Massachusetts",
+  "city": "Boston",
+  "width": 3139,
+  "height": 4395,
+  "images": {
+    "full": "https://cdn.servenupphotos.net/photos/263c707b11b8-dscf7045.jpg",
+    "key": "photos/263c707b11b8-dscf7045.jpg",
+    "xlarge": "https://cdn.servenupphotos.net/photos/263c707b11b8-dscf7045-xlarge.webp?faces=mwi54e8d",
+    "large": "https://cdn.servenupphotos.net/photos/263c707b11b8-dscf7045-large.webp?faces=mwi54e8d",
+    "medium": "https://cdn.servenupphotos.net/photos/263c707b11b8-dscf7045-medium.webp?faces=mwi54e8d",
+    "small": "https://cdn.servenupphotos.net/photos/263c707b11b8-dscf7045-small.webp?faces=mwi54e8d",
+    "xsmall": "https://cdn.servenupphotos.net/photos/263c707b11b8-dscf7045-xsmall.webp?faces=mwi54e8d",
+    "preview": "https://cdn.servenupphotos.net/photos/263c707b11b8-dscf7045-preview.webp?faces=mwi54e8d",
+    "thumbnail": "https://cdn.servenupphotos.net/photos/263c707b11b8-dscf7045-thumbnail.webp?crop=0,901,3139&faces=mwi54e8d",
+    "thumbnailpreview": "https://cdn.servenupphotos.net/photos/263c707b11b8-dscf7045-thumbnailpreview.webp?crop=0,901,3139&faces=mwi54e8d",
+    "thumbnailcrop": {
+      "x": 0,
+      "y": 901,
+      "size": 3139,
+      "outputSize": 500
+    }
+  },
+  "isSocialMediaEligible": false,
+  "websiteSpotlight": null,
+  "exifOriginals": {},
+  "manualAperture": false,
+  "noGps": false,
+  "spotlightZones": [],
+  "socialPosts": [],
+  "reEdit": {
+    "reason": "Pixelate 1 face",
+    "date": "2026-11-15"
+  },
+  "perceptualHash": "b725b329380e4e44",
+  "colors": {
+    "average": {
+      "hex": "#625b54",
+      "lab": {
+        "l": 39,
+        "a": 1.54,
+        "b": 4.91
+      },
+      "hcl": {
+        "h": 72.61,
+        "c": 5.15,
+        "l": 39
+      }
+    },
+    "buckets": [
+      {
+        "name": "red",
+        "hex": "#ff0000",
+        "share": 0.0964
+      },
+      {
+        "name": "orange",
+        "hex": "#ff8000",
+        "share": 0.0703
+      },
+      {
+        "name": "yellow",
+        "hex": "#ffff00",
+        "share": 0.0886
+      },
+      {
+        "name": "chartreuse",
+        "hex": "#80ff00",
+        "share": 0.0534
+      },
+      {
+        "name": "green",
+        "hex": "#00ff00",
+        "share": 0.0031
+      },
+      {
+        "name": "spring green",
+        "hex": "#00ff80",
+        "share": 0.0003
+      },
+      {
+        "name": "cyan",
+        "hex": "#00ffff",
+        "share": 0.0062
+      },
+      {
+        "name": "azure",
+        "hex": "#0080ff",
+        "share": 0.0834
+      },
+      {
+        "name": "blue",
+        "hex": "#0000ff",
+        "share": 0.0072
+      },
+      {
+        "name": "violet",
+        "hex": "#8000ff",
+        "share": 0.0086
+      },
+      {
+        "name": "magenta",
+        "hex": "#ff00ff",
+        "share": 0.0047
+      },
+      {
+        "name": "rose",
+        "hex": "#ff0080",
+        "share": 0.0207
+      }
+    ],
+    "neutrals": {
+      "share": 0.5571,
+      "histogram": [
+        {
+          "from": 0,
+          "to": 5,
+          "hex": "#090909",
+          "share": 0.0902
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "hex": "#171717",
+          "share": 0.0716
+        },
+        {
+          "from": 10,
+          "to": 15,
+          "hex": "#212121",
+          "share": 0.0634
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "hex": "#2b2b2b",
+          "share": 0.066
+        },
+        {
+          "from": 20,
+          "to": 25,
+          "hex": "#363636",
+          "share": 0.0286
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "hex": "#414141",
+          "share": 0.0235
+        },
+        {
+          "from": 30,
+          "to": 35,
+          "hex": "#4c4c4c",
+          "share": 0.0166
+        },
+        {
+          "from": 35,
+          "to": 40,
+          "hex": "#585858",
+          "share": 0.0164
+        },
+        {
+          "from": 40,
+          "to": 45,
+          "hex": "#646464",
+          "share": 0.017
+        },
+        {
+          "from": 45,
+          "to": 50,
+          "hex": "#717171",
+          "share": 0.0127
+        },
+        {
+          "from": 50,
+          "to": 55,
+          "hex": "#7d7d7d",
+          "share": 0.0132
+        },
+        {
+          "from": 55,
+          "to": 60,
+          "hex": "#8a8a8a",
+          "share": 0.015
+        },
+        {
+          "from": 60,
+          "to": 65,
+          "hex": "#979797",
+          "share": 0.0339
+        },
+        {
+          "from": 65,
+          "to": 70,
+          "hex": "#a4a4a4",
+          "share": 0.0238
+        },
+        {
+          "from": 70,
+          "to": 75,
+          "hex": "#b2b2b2",
+          "share": 0.0106
+        },
+        {
+          "from": 75,
+          "to": 80,
+          "hex": "#bfbfbf",
+          "share": 0.0093
+        },
+        {
+          "from": 80,
+          "to": 85,
+          "hex": "#cdcdcd",
+          "share": 0.0134
+        },
+        {
+          "from": 85,
+          "to": 90,
+          "hex": "#dbdbdb",
+          "share": 0.0106
+        },
+        {
+          "from": 90,
+          "to": 95,
+          "hex": "#e9e9e9",
+          "share": 0.0089
+        },
+        {
+          "from": 95,
+          "to": 100,
+          "hex": "#f8f8f8",
+          "share": 0.0127
+        }
+      ]
+    },
+    "lightness": 39,
+    "chroma": 17.14,
+    "peakChroma": 41.06,
+    "samples": 9628
+  },
+  "faces": [
+    {
+      "x": 746,
+      "y": 2304,
+      "width": 91,
+      "height": 91,
+      "blocks": 8,
+      "shape": "circle",
+      "edge": "blocks",
+      "keep": true
+    },
+    {
+      "x": 737,
+      "y": 2219,
+      "width": 91,
+      "height": 91,
+      "blocks": 8,
+      "shape": "circle",
+      "edge": "blocks",
+      "keep": true
+    },
+    {
+      "x": 746,
+      "y": 2201,
+      "width": 91,
+      "height": 91,
+      "blocks": 8,
+      "shape": "circle",
+      "edge": "blocks",
+      "keep": true
+    },
+    {
+      "x": 765,
+      "y": 2160,
+      "width": 91,
+      "height": 91,
+      "blocks": 8,
+      "shape": "circle",
+      "edge": "blocks",
+      "keep": true
+    },
+    {
+      "x": 935,
+      "y": 2151,
+      "width": 87,
+      "height": 118,
+      "blocks": 8,
+      "keep": true
+    },
+    {
+      "x": 796,
+      "y": 2111,
+      "width": 138,
+      "height": 91,
+      "blocks": 8,
+      "edge": "blocks",
+      "rotation": -26,
+      "keep": true
+    },
+    {
+      "x": 899,
+      "y": 2100,
+      "width": 91,
+      "height": 91,
+      "blocks": 8,
+      "shape": "circle",
+      "edge": "blocks",
+      "keep": true
+    },
+    {
+      "x": 769,
+      "y": 2137,
+      "width": 222,
+      "height": 264,
+      "blocks": 40,
+      "shape": "circle",
+      "edge": "blocks"
+    }
+  ]
+}

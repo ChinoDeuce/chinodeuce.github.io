@@ -1,0 +1,7 @@
+{
+  "id": "tall-grass",
+  "name": "tall-grass",
+  "description": "tall grasses and reeds",
+  "parent": "grass",
+  "photos": [194, 197, 234, 405, 499, 712]
+}

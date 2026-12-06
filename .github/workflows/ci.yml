@@ -1,0 +1,179 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # On pull requests, skips the jobs whose files didn't change. A skipped job
+  # still counts as passing for required checks. Pushes to main run both.
+  changes:
+    name: Changed files
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: read
+    outputs:
+      typescript: ${{ steps.filter.outputs.typescript }}
+      go: ${{ steps.filter.outputs.go }}
+      workflows: ${{ steps.filter.outputs.workflows }}
+    steps:
+      - id: filter
+        if: github.event_name == 'pull_request'
+        uses: dorny/paths-filter@v4
+        with:
+          # A file counts only if it matches every pattern of a filter.
+          predicate-quantifier: every
+          filters: |
+            typescript:
+              # oxfmt also checks the YAML, JSON and Markdown in be-pipeline,
+              # so only its Go files are left out.
+              - '**'
+              - '!apps/be-pipeline/**/*.go'
+              - '!apps/be-pipeline/go.{mod,sum}'
+              - '!plugins/*/be-pipeline/**/*.go'
+              - '!plugins/*/be-pipeline/go.{mod,sum}'
+            go:
+              # One pattern, since a file has to match all of them. The oxfmt
+              # config and lockfile are here because the Go tests check the
+              # pipeline's JSON against oxfmt.
+              - '{apps/be-pipeline/**,plugins/*/be-pipeline/**,go.work,go.work.sum,.github/workflows/ci.yml,.oxfmtrc.json,pnpm-lock.yaml}'
+            workflows:
+              - '.github/**'
+
+  typescript:
+    name: TypeScript (lint, format, typecheck, fallow)
+    needs: changes
+    if: github.event_name == 'push' || needs.changes.outputs.typescript == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      # Lint, format, typecheck, fallow and every check in scripts/checks/, the same as on a laptop.
+      - name: check
+        run: pnpm check
+      # bff-pipeline's build is the same tsc pass as its typecheck, so only
+      # the Vite apps are built.
+      - name: build
+        run: pnpm --filter @servenup/portfolio --filter @servenup/client-pipeline build
+      - name: tests
+        run: pnpm test
+
+  # Builds the pipeline's Docker image the way Coolify does on the Raspberry Pi. That image installs only
+  # the pipeline's packages, so a portfolio file the pipeline imports can fail to find a package here
+  # even when the build above passes (see docs/gallery.md). Stops after the build stage, which is the
+  # part that can break.
+  docker:
+    name: Docker (pipeline image)
+    needs: changes
+    if: github.event_name == 'push' || needs.changes.outputs.typescript == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # cacheonly runs the build without copying the finished image into Docker, which took about 35 seconds
+      # and nothing here uses (https://docs.docker.com/build/exporters/#cache-only-export).
+      - name: docker build
+        run: docker buildx build --file apps/bff-pipeline/Dockerfile --target build --output type=cacheonly .
+
+  # Builds the backend's whole Docker image the way Coolify does on the Raspberry Pi: from the
+  # repository root, so the build sees go.work and every plugin's Go part, and through the runtime
+  # stage, so a base image bump that drops one of its Alpine packages (Chromium, the fonts,
+  # exiftool) fails here instead of on the Pi.
+  docker-backend:
+    name: Docker (backend image)
+    needs: changes
+    if: github.event_name == 'push' || needs.changes.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # cacheonly runs the build without copying the finished image into Docker, which took about 35 seconds
+      # and nothing here uses (https://docs.docker.com/build/exporters/#cache-only-export). The GitHub Actions
+      # layer cache isn't used: restoring the Chromium and fonts layer from it took longer than installing them.
+      - name: docker build
+        run: docker buildx build --file apps/be-pipeline/Dockerfile --output type=cacheonly .
+
+  go:
+    name: Go (be-pipeline)
+    needs: changes
+    if: github.event_name == 'push' || needs.changes.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/be-pipeline
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: apps/be-pipeline/go.mod
+          # The backend's go.sum and go.work.sum (the plugins' modules have no go.sum of their own), so
+          # the cached modules are saved again when a plugin's dependencies change, not only the backend's.
+          cache-dependency-path: |
+            apps/be-pipeline/go.sum
+            go.work.sum
+      # The Go tests run the repository's oxfmt on the JSON the pipeline
+      # commits, so a photo data pull request can't fail the format check.
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+        working-directory: .
+      - name: golangci-lint
+        uses: golangci/golangci-lint-action@v9
+        with:
+          version: v2.14.0
+          working-directory: apps/be-pipeline
+      # The race detector catches data races in the backend's concurrent R2 and GitHub reads (internal/throttle, memo, progress).
+      # versions and storage start no goroutines of their own, but their tests encode real WEBP and AVIF
+      # files, which the race detector slows about twentyfold (over two minutes instead of five seconds),
+      # so they run without it.
+      - name: go test
+        run: |
+          mapfile -t raced < <(go list ./... | grep -v -e '/internal/versions$' -e '/internal/storage$')
+          go test -race "${raced[@]}"
+          go test ./internal/versions/ ./internal/storage/
+        env:
+          # Fail, rather than skip, the oxfmt comparison if oxfmt is missing.
+          REQUIRE_OXFMT: "1"
+      - run: go build ./...
+      # Each plugin's Go part is its own module in go.work, so ./... above doesn't reach it. Run from the
+      # root, go.work lets one golangci-lint and one go test take every plugin's packages at once, which
+      # loads the shared dependencies once and runs the packages in parallel (a loop of one call per
+      # module took about three minutes). The root has no .golangci.yml, so the plugins keep the default linters.
+      - name: plugins (golangci-lint, go test)
+        working-directory: .
+        run: |
+          mapfile -t mods < <(for mod in plugins/*/be-pipeline; do [ -f "$mod/go.mod" ] && echo "./$mod/..."; done)
+          golangci-lint run "${mods[@]}"
+          go test -race "${mods[@]}"
+      # golangci-lint's dupl sees one module at a time, so this compares every module at once
+      # (docs/go-duplicate-check.md). pnpm check runs it too; here it fails if Go can't run it.
+      - name: Go code copied between modules
+        working-directory: .
+        run: node scripts/checks/go-dupes.mjs
+        env:
+          REQUIRE_GO: "1"
+
+  workflows:
+    name: Workflows (actionlint)
+    needs: changes
+    if: github.event_name == 'push' || needs.changes.outputs.workflows == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # The image bundles shellcheck and pyflakes, so the run: blocks are
+      # checked too.
+      - name: actionlint
+        uses: docker://rhysd/actionlint:1.7.7
+        with:
+          args: -color

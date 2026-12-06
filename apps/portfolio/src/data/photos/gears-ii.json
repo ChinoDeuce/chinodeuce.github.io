@@ -1,0 +1,261 @@
+{
+  "id": 50,
+  "title": "Gears II",
+  "comment": null,
+  "file": "IMG_6967.jpg",
+  "addedDate": "2026-10-23T13:24:41Z",
+  "camera": "Canon EOS Rebel T6i",
+  "lens": "EF-S18-135mm f/3.5-5.6 IS STM",
+  "aperture": 5,
+  "exposure": "1/30",
+  "iso": 400,
+  "focalLength": 56,
+  "gpsPosition": null,
+  "customGpsPosition": null,
+  "createDate": "2017:10:14 14:51:04",
+  "customCreateDate": null,
+  "placeName": "Fifth Avenue Presbyterian Church",
+  "customCity": "New York City",
+  "customState": null,
+  "customCountry": "United States of America",
+  "country": null,
+  "state": null,
+  "city": null,
+  "width": 6000,
+  "height": 3113,
+  "images": {
+    "full": "https://cdn.servenupphotos.net/photos/1d56f3713dee-img-6967.jpg",
+    "key": "photos/1d56f3713dee-img-6967.jpg",
+    "xlarge": "https://cdn.servenupphotos.net/photos/1d56f3713dee-img-6967-xlarge.webp",
+    "large": "https://cdn.servenupphotos.net/photos/1d56f3713dee-img-6967-large.webp",
+    "medium": "https://cdn.servenupphotos.net/photos/1d56f3713dee-img-6967-medium.webp",
+    "small": "https://cdn.servenupphotos.net/photos/1d56f3713dee-img-6967-small.webp",
+    "xsmall": "https://cdn.servenupphotos.net/photos/1d56f3713dee-img-6967-xsmall.webp",
+    "preview": "https://cdn.servenupphotos.net/photos/1d56f3713dee-img-6967-preview.webp",
+    "thumbnail": "https://cdn.servenupphotos.net/photos/1d56f3713dee-img-6967-thumbnail.webp?crop=628,0,3113",
+    "thumbnailpreview": "https://cdn.servenupphotos.net/photos/1d56f3713dee-img-6967-thumbnailpreview.webp?crop=628,0,3113",
+    "thumbnailcrop": {
+      "x": 628,
+      "y": 0,
+      "size": 3113,
+      "outputSize": 500
+    }
+  },
+  "isSocialMediaEligible": false,
+  "websiteSpotlight": null,
+  "exifOriginals": {},
+  "manualAperture": false,
+  "spotlightZones": [],
+  "socialPosts": [],
+  "reEdit": {
+    "reason": "Crop to 16:9",
+    "date": "2026-11-15"
+  },
+  "colors": {
+    "average": {
+      "hex": "#292929",
+      "lab": {
+        "l": 16.63,
+        "a": -0,
+        "b": -0
+      },
+      "hcl": {
+        "h": 259.96,
+        "c": 0,
+        "l": 16.63
+      }
+    },
+    "buckets": [
+      {
+        "name": "red",
+        "hex": "#ff0000",
+        "share": 0
+      },
+      {
+        "name": "orange",
+        "hex": "#ff8000",
+        "share": 0
+      },
+      {
+        "name": "yellow",
+        "hex": "#ffff00",
+        "share": 0
+      },
+      {
+        "name": "chartreuse",
+        "hex": "#80ff00",
+        "share": 0
+      },
+      {
+        "name": "green",
+        "hex": "#00ff00",
+        "share": 0
+      },
+      {
+        "name": "spring green",
+        "hex": "#00ff80",
+        "share": 0
+      },
+      {
+        "name": "cyan",
+        "hex": "#00ffff",
+        "share": 0
+      },
+      {
+        "name": "azure",
+        "hex": "#0080ff",
+        "share": 0
+      },
+      {
+        "name": "blue",
+        "hex": "#0000ff",
+        "share": 0
+      },
+      {
+        "name": "violet",
+        "hex": "#8000ff",
+        "share": 0
+      },
+      {
+        "name": "magenta",
+        "hex": "#ff00ff",
+        "share": 0
+      },
+      {
+        "name": "rose",
+        "hex": "#ff0080",
+        "share": 0
+      }
+    ],
+    "neutrals": {
+      "share": 1,
+      "histogram": [
+        {
+          "from": 0,
+          "to": 5,
+          "hex": "#090909",
+          "share": 0.5752
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "hex": "#171717",
+          "share": 0.077
+        },
+        {
+          "from": 10,
+          "to": 15,
+          "hex": "#212121",
+          "share": 0.056
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "hex": "#2b2b2b",
+          "share": 0.0361
+        },
+        {
+          "from": 20,
+          "to": 25,
+          "hex": "#363636",
+          "share": 0.0219
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "hex": "#414141",
+          "share": 0.0224
+        },
+        {
+          "from": 30,
+          "to": 35,
+          "hex": "#4c4c4c",
+          "share": 0.0187
+        },
+        {
+          "from": 35,
+          "to": 40,
+          "hex": "#585858",
+          "share": 0.0174
+        },
+        {
+          "from": 40,
+          "to": 45,
+          "hex": "#646464",
+          "share": 0.0177
+        },
+        {
+          "from": 45,
+          "to": 50,
+          "hex": "#717171",
+          "share": 0.0175
+        },
+        {
+          "from": 50,
+          "to": 55,
+          "hex": "#7d7d7d",
+          "share": 0.0166
+        },
+        {
+          "from": 55,
+          "to": 60,
+          "hex": "#8a8a8a",
+          "share": 0.0175
+        },
+        {
+          "from": 60,
+          "to": 65,
+          "hex": "#979797",
+          "share": 0.0156
+        },
+        {
+          "from": 65,
+          "to": 70,
+          "hex": "#a4a4a4",
+          "share": 0.0154
+        },
+        {
+          "from": 70,
+          "to": 75,
+          "hex": "#b2b2b2",
+          "share": 0.0145
+        },
+        {
+          "from": 75,
+          "to": 80,
+          "hex": "#bfbfbf",
+          "share": 0.0154
+        },
+        {
+          "from": 80,
+          "to": 85,
+          "hex": "#cdcdcd",
+          "share": 0.0122
+        },
+        {
+          "from": 85,
+          "to": 90,
+          "hex": "#dbdbdb",
+          "share": 0.0126
+        },
+        {
+          "from": 90,
+          "to": 95,
+          "hex": "#e9e9e9",
+          "share": 0.0086
+        },
+        {
+          "from": 95,
+          "to": 100,
+          "hex": "#f8f8f8",
+          "share": 0.0116
+        }
+      ]
+    },
+    "lightness": 16.63,
+    "chroma": 0,
+    "peakChroma": 0.01,
+    "samples": 9727
+  },
+  "notes": "Quality Check (aspect ratio): the Small version is 500 × 259 (1.93:1), not the 16:9 crop for a landscape photo."
+}

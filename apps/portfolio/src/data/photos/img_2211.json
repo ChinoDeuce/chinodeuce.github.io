@@ -1,0 +1,262 @@
+{
+  "id": 92,
+  "title": null,
+  "comment": null,
+  "file": "IMG_2211.jpg",
+  "addedDate": null,
+  "camera": "Canon EOS 80D",
+  "lens": "EF-S35mm f/2.8 MACRO IS STM",
+  "aperture": 5.6,
+  "exposure": "1/160",
+  "iso": 800,
+  "focalLength": 35,
+  "gpsPosition": "41 deg 14' 13.64\" N, 73 deg 23' 44.79\" W",
+  "customGpsPosition": null,
+  "createDate": "2018:10:06 16:44:56",
+  "customCreateDate": null,
+  "placeName": "Devil's Den State Park",
+  "customCity": null,
+  "customState": null,
+  "customCountry": null,
+  "country": "United States",
+  "state": "Connecticut",
+  "city": "Weston",
+  "width": 6000,
+  "height": 3564,
+  "images": {
+    "full": "https://cdn.servenupphotos.net/photos/da65e31a8a7b-img-2211.jpg",
+    "key": "photos/da65e31a8a7b-img-2211.jpg",
+    "xlarge": "https://cdn.servenupphotos.net/photos/da65e31a8a7b-img-2211-xlarge.webp",
+    "large": "https://cdn.servenupphotos.net/photos/da65e31a8a7b-img-2211-large.webp",
+    "medium": "https://cdn.servenupphotos.net/photos/da65e31a8a7b-img-2211-medium.webp",
+    "small": "https://cdn.servenupphotos.net/photos/da65e31a8a7b-img-2211-small.webp",
+    "xsmall": "https://cdn.servenupphotos.net/photos/da65e31a8a7b-img-2211-xsmall.webp",
+    "preview": "https://cdn.servenupphotos.net/photos/da65e31a8a7b-img-2211-preview.webp",
+    "thumbnail": "https://cdn.servenupphotos.net/photos/da65e31a8a7b-img-2211-thumbnail.webp",
+    "thumbnailpreview": "https://cdn.servenupphotos.net/photos/da65e31a8a7b-img-2211-thumbnailpreview.webp",
+    "thumbnailcrop": {
+      "x": 1218,
+      "y": 0,
+      "size": 3564,
+      "outputSize": 500
+    }
+  },
+  "isSocialMediaEligible": false,
+  "websiteSpotlight": null,
+  "exifOriginals": {},
+  "manualAperture": false,
+  "spotlightZones": [],
+  "socialPosts": [],
+  "reEdit": {
+    "reason": "Crop to 16:9",
+    "date": "2026-11-15"
+  },
+  "undecided": true,
+  "colors": {
+    "average": {
+      "hex": "#5a2f0e",
+      "lab": {
+        "l": 24.34,
+        "a": 16.77,
+        "b": 28.46
+      },
+      "hcl": {
+        "h": 59.5,
+        "c": 33.03,
+        "l": 24.34
+      }
+    },
+    "buckets": [
+      {
+        "name": "red",
+        "hex": "#ff0000",
+        "share": 0.0012
+      },
+      {
+        "name": "orange",
+        "hex": "#ff8000",
+        "share": 0.5401
+      },
+      {
+        "name": "yellow",
+        "hex": "#ffff00",
+        "share": 0.0003
+      },
+      {
+        "name": "chartreuse",
+        "hex": "#80ff00",
+        "share": 0
+      },
+      {
+        "name": "green",
+        "hex": "#00ff00",
+        "share": 0
+      },
+      {
+        "name": "spring green",
+        "hex": "#00ff80",
+        "share": 0
+      },
+      {
+        "name": "cyan",
+        "hex": "#00ffff",
+        "share": 0
+      },
+      {
+        "name": "azure",
+        "hex": "#0080ff",
+        "share": 0
+      },
+      {
+        "name": "blue",
+        "hex": "#0000ff",
+        "share": 0
+      },
+      {
+        "name": "violet",
+        "hex": "#8000ff",
+        "share": 0
+      },
+      {
+        "name": "magenta",
+        "hex": "#ff00ff",
+        "share": 0
+      },
+      {
+        "name": "rose",
+        "hex": "#ff0080",
+        "share": 0
+      }
+    ],
+    "neutrals": {
+      "share": 0.4584,
+      "histogram": [
+        {
+          "from": 0,
+          "to": 5,
+          "hex": "#090909",
+          "share": 0.266
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "hex": "#171717",
+          "share": 0.0764
+        },
+        {
+          "from": 10,
+          "to": 15,
+          "hex": "#212121",
+          "share": 0.0578
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "hex": "#2b2b2b",
+          "share": 0.053
+        },
+        {
+          "from": 20,
+          "to": 25,
+          "hex": "#363636",
+          "share": 0.0023
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "hex": "#414141",
+          "share": 0.0015
+        },
+        {
+          "from": 30,
+          "to": 35,
+          "hex": "#4c4c4c",
+          "share": 0.0005
+        },
+        {
+          "from": 35,
+          "to": 40,
+          "hex": "#585858",
+          "share": 0.0007
+        },
+        {
+          "from": 40,
+          "to": 45,
+          "hex": "#646464",
+          "share": 0.0001
+        },
+        {
+          "from": 45,
+          "to": 50,
+          "hex": "#717171",
+          "share": 0
+        },
+        {
+          "from": 50,
+          "to": 55,
+          "hex": "#7d7d7d",
+          "share": 0
+        },
+        {
+          "from": 55,
+          "to": 60,
+          "hex": "#8a8a8a",
+          "share": 0
+        },
+        {
+          "from": 60,
+          "to": 65,
+          "hex": "#979797",
+          "share": 0
+        },
+        {
+          "from": 65,
+          "to": 70,
+          "hex": "#a4a4a4",
+          "share": 0
+        },
+        {
+          "from": 70,
+          "to": 75,
+          "hex": "#b2b2b2",
+          "share": 0
+        },
+        {
+          "from": 75,
+          "to": 80,
+          "hex": "#bfbfbf",
+          "share": 0
+        },
+        {
+          "from": 80,
+          "to": 85,
+          "hex": "#cdcdcd",
+          "share": 0
+        },
+        {
+          "from": 85,
+          "to": 90,
+          "hex": "#dbdbdb",
+          "share": 0
+        },
+        {
+          "from": 90,
+          "to": 95,
+          "hex": "#e9e9e9",
+          "share": 0
+        },
+        {
+          "from": 95,
+          "to": 100,
+          "hex": "#f8f8f8",
+          "share": 0
+        }
+      ]
+    },
+    "lightness": 24.34,
+    "chroma": 33.33,
+    "peakChroma": 62.49,
+    "samples": 9728
+  },
+  "notes": "Quality Check (aspect ratio): the Small version is 500 × 297 (1.68:1), not the 16:9 crop for a landscape photo."
+}

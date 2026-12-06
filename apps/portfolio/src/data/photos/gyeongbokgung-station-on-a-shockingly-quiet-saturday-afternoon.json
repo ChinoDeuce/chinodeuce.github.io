@@ -1,0 +1,267 @@
+{
+  "id": 2,
+  "title": "Gyeongbokgung Station on a (shockingly quiet) Saturday afternoon.",
+  "comment": "One of the first things I did when I was in Seoul was get a Climate Card (the Metrocard/Oyster Card/SUICA etc equivalent). The public transit coverage was so good that I ended up only needing to get a taxi once! As a sort-of New Yorker, one of the obvious things I could say was that the stations in Korea were extremely clean. But I think the more interesting thing ended up being the amount of emergency equipment that was available in cabinets through every station I was in. From heatstroke recovery to earthquake supplies, it really added to my overall peace of mind and struck me as very thoughtful (and probably something that can't really exist in a less collectivist society, unfortunately).",
+  "file": "DSCF2998.jpg",
+  "addedDate": "2026-10-22T13:29:18Z",
+  "camera": "Fujifilm X-T5",
+  "lens": "XF18-135mmF3.5-5.6R LM OIS WR",
+  "aperture": 4.7,
+  "exposure": "1/60",
+  "iso": 1600,
+  "focalLength": 43.9,
+  "gpsPosition": "37 deg 34' 32.94\" N, 126 deg 58' 25.89\" E",
+  "customGpsPosition": null,
+  "createDate": "2026:05:17 11:27:05",
+  "customCreateDate": null,
+  "country": "South Korea",
+  "state": "Seoul",
+  "city": null,
+  "width": 7634,
+  "height": 4294,
+  "images": {
+    "full": "https://cdn.servenupphotos.net/photos/d0c36e73577e-dscf2998.jpg",
+    "key": "photos/d0c36e73577e-dscf2998.jpg",
+    "xlarge": "https://cdn.servenupphotos.net/photos/d0c36e73577e-dscf2998-xlarge.webp",
+    "large": "https://cdn.servenupphotos.net/photos/d0c36e73577e-dscf2998-large.webp",
+    "medium": "https://cdn.servenupphotos.net/photos/d0c36e73577e-dscf2998-medium.webp",
+    "small": "https://cdn.servenupphotos.net/photos/d0c36e73577e-dscf2998-small.webp",
+    "xsmall": "https://cdn.servenupphotos.net/photos/d0c36e73577e-dscf2998-xsmall.webp",
+    "preview": "https://cdn.servenupphotos.net/photos/d0c36e73577e-dscf2998-preview.webp",
+    "thumbnail": "https://cdn.servenupphotos.net/photos/d0c36e73577e-dscf2998-thumbnail.webp",
+    "thumbnailpreview": "https://cdn.servenupphotos.net/photos/d0c36e73577e-dscf2998-thumbnailpreview.webp",
+    "thumbnailcrop": {
+      "x": 3889,
+      "y": 648,
+      "size": 3469,
+      "outputSize": 500
+    }
+  },
+  "isSocialMediaEligible": false,
+  "websiteSpotlight": null,
+  "exifOriginals": {},
+  "manualAperture": false,
+  "placeName": "gyeongbokgung-station",
+  "customCity": "Seoul",
+  "customState": null,
+  "customCountry": null,
+  "spotlightZones": [],
+  "socialPosts": [
+    {
+      "platform": "instagram",
+      "status": "scheduled",
+      "date": "2026-10-14",
+      "url": "",
+      "caption": "Gyeongbokgung Station on a (shockingly quiet) Saturday afternoon.\n\n2026.05.17\nFujifilm X-T5, XF18-135mm @ 44mm, 1/60sec, ƒ 4.7, ISO 1600\n경복궁역 (Gyeongbokgung-yeok)\n\nOne of the first things I did when I was in Seoul was get a Climate Card (the Metrocard/Oyster Card/SUICA etc equivalent). The public transit coverage was so good that I ended up only needing to get a taxi once! As a sort-of New Yorker, one of the obvious things I could say was that the stations in Korea were extremely clean. But I think the more interesting thing ended up being the amount of emergency equipment that was available in cabinets through every station I was in. From heatstroke recovery to earthquake supplies, it really added to my overall peace of mind and struck me as very thoughtful (and probably something that can't really exist in a less collectivist society, unfortunately).",
+      "hashtags": []
+    }
+  ],
+  "reEdit": null,
+  "colors": {
+    "average": {
+      "hex": "#595859",
+      "lab": {
+        "l": 37.37,
+        "a": 0.84,
+        "b": -0.87
+      },
+      "hcl": {
+        "h": 314.19,
+        "c": 1.21,
+        "l": 37.37
+      }
+    },
+    "buckets": [
+      {
+        "name": "red",
+        "hex": "#ff0000",
+        "share": 0.0004
+      },
+      {
+        "name": "orange",
+        "hex": "#ff8000",
+        "share": 0.0102
+      },
+      {
+        "name": "yellow",
+        "hex": "#ffff00",
+        "share": 0
+      },
+      {
+        "name": "chartreuse",
+        "hex": "#80ff00",
+        "share": 0
+      },
+      {
+        "name": "green",
+        "hex": "#00ff00",
+        "share": 0
+      },
+      {
+        "name": "spring green",
+        "hex": "#00ff80",
+        "share": 0.0001
+      },
+      {
+        "name": "cyan",
+        "hex": "#00ffff",
+        "share": 0
+      },
+      {
+        "name": "azure",
+        "hex": "#0080ff",
+        "share": 0.0005
+      },
+      {
+        "name": "blue",
+        "hex": "#0000ff",
+        "share": 0.0015
+      },
+      {
+        "name": "violet",
+        "hex": "#8000ff",
+        "share": 0
+      },
+      {
+        "name": "magenta",
+        "hex": "#ff00ff",
+        "share": 0
+      },
+      {
+        "name": "rose",
+        "hex": "#ff0080",
+        "share": 0.0001
+      }
+    ],
+    "neutrals": {
+      "share": 0.9872,
+      "histogram": [
+        {
+          "from": 0,
+          "to": 5,
+          "hex": "#090909",
+          "share": 0.1438
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "hex": "#171717",
+          "share": 0.1041
+        },
+        {
+          "from": 10,
+          "to": 15,
+          "hex": "#212121",
+          "share": 0.0844
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "hex": "#2b2b2b",
+          "share": 0.0655
+        },
+        {
+          "from": 20,
+          "to": 25,
+          "hex": "#363636",
+          "share": 0.0456
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "hex": "#414141",
+          "share": 0.0515
+        },
+        {
+          "from": 30,
+          "to": 35,
+          "hex": "#4c4c4c",
+          "share": 0.0486
+        },
+        {
+          "from": 35,
+          "to": 40,
+          "hex": "#585858",
+          "share": 0.0284
+        },
+        {
+          "from": 40,
+          "to": 45,
+          "hex": "#646464",
+          "share": 0.0189
+        },
+        {
+          "from": 45,
+          "to": 50,
+          "hex": "#717171",
+          "share": 0.0195
+        },
+        {
+          "from": 50,
+          "to": 55,
+          "hex": "#7d7d7d",
+          "share": 0.0254
+        },
+        {
+          "from": 55,
+          "to": 60,
+          "hex": "#8a8a8a",
+          "share": 0.0394
+        },
+        {
+          "from": 60,
+          "to": 65,
+          "hex": "#979797",
+          "share": 0.0613
+        },
+        {
+          "from": 65,
+          "to": 70,
+          "hex": "#a4a4a4",
+          "share": 0.0867
+        },
+        {
+          "from": 70,
+          "to": 75,
+          "hex": "#b2b2b2",
+          "share": 0.0721
+        },
+        {
+          "from": 75,
+          "to": 80,
+          "hex": "#bfbfbf",
+          "share": 0.0352
+        },
+        {
+          "from": 80,
+          "to": 85,
+          "hex": "#cdcdcd",
+          "share": 0.0139
+        },
+        {
+          "from": 85,
+          "to": 90,
+          "hex": "#dbdbdb",
+          "share": 0.0158
+        },
+        {
+          "from": 90,
+          "to": 95,
+          "hex": "#e9e9e9",
+          "share": 0.0123
+        },
+        {
+          "from": 95,
+          "to": 100,
+          "hex": "#f8f8f8",
+          "share": 0.0148
+        }
+      ]
+    },
+    "lightness": 37.37,
+    "chroma": 3.28,
+    "peakChroma": 6.91,
+    "samples": 9900
+  },
+  "notes": "Shows a seokdeung stone lantern; 'seokdeung' isn't a tag, since only 1 photo has one."
+}

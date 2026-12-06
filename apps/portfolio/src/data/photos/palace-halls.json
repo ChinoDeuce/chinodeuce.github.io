@@ -1,0 +1,269 @@
+{
+  "title": "Palace Halls",
+  "comment": null,
+  "id": 129,
+  "file": "DSCF3086.jpg",
+  "addedDate": "2026-10-23T19:01:30Z",
+  "camera": "Fujifilm X-T5",
+  "lens": "XF18-135mmF3.5-5.6R LM OIS WR",
+  "aperture": 5,
+  "exposure": "1/70",
+  "iso": 125,
+  "focalLength": 18,
+  "gpsPosition": "37 deg 34' 37.90\" N, 126 deg 58' 34.69\" E",
+  "customGpsPosition": null,
+  "createDate": "2026:05:17 13:06:28",
+  "customCreateDate": null,
+  "placeName": "Gyeongbokgung Palace",
+  "customCity": "Seoul",
+  "customState": null,
+  "customCountry": null,
+  "country": "South Korea",
+  "state": "Seoul",
+  "city": null,
+  "width": 4832,
+  "height": 6765,
+  "images": {
+    "full": "https://cdn.servenupphotos.net/photos/551fa7d2148c-dscf3086.jpg",
+    "key": "photos/551fa7d2148c-dscf3086.jpg",
+    "xlarge": "https://cdn.servenupphotos.net/photos/551fa7d2148c-dscf3086-xlarge.webp",
+    "large": "https://cdn.servenupphotos.net/photos/551fa7d2148c-dscf3086-large.webp",
+    "medium": "https://cdn.servenupphotos.net/photos/551fa7d2148c-dscf3086-medium.webp",
+    "small": "https://cdn.servenupphotos.net/photos/551fa7d2148c-dscf3086-small.webp",
+    "xsmall": "https://cdn.servenupphotos.net/photos/551fa7d2148c-dscf3086-xsmall.webp",
+    "preview": "https://cdn.servenupphotos.net/photos/551fa7d2148c-dscf3086-preview.webp",
+    "thumbnail": "https://cdn.servenupphotos.net/photos/551fa7d2148c-dscf3086-thumbnail.webp?crop=241,241,4591",
+    "thumbnailpreview": "https://cdn.servenupphotos.net/photos/551fa7d2148c-dscf3086-thumbnailpreview.webp?crop=241,241,4591",
+    "thumbnailcrop": {
+      "x": 241,
+      "y": 241,
+      "size": 4591,
+      "outputSize": 500
+    }
+  },
+  "isSocialMediaEligible": false,
+  "websiteSpotlight": null,
+  "exifOriginals": {},
+  "manualAperture": false,
+  "spotlightZones": [],
+  "socialPosts": [
+    {
+      "platform": "instagram",
+      "status": "scheduled",
+      "date": "2026-10-21",
+      "url": "",
+      "caption": "Palace Halls\n\n2026.05.17\nFujifilm X-T5, XF18-135mm @ 18mm, 1/70sec, ƒ 5, ISO 125\n경복궁 (Gyeongbokgung)",
+      "hashtags": []
+    }
+  ],
+  "reEdit": null,
+  "colors": {
+    "average": {
+      "hex": "#7b6660",
+      "lab": {
+        "l": 44.92,
+        "a": 7.34,
+        "b": 6.51
+      },
+      "hcl": {
+        "h": 41.59,
+        "c": 9.81,
+        "l": 44.92
+      }
+    },
+    "buckets": [
+      {
+        "name": "red",
+        "hex": "#ff0000",
+        "share": 0.1786
+      },
+      {
+        "name": "orange",
+        "hex": "#ff8000",
+        "share": 0.0661
+      },
+      {
+        "name": "yellow",
+        "hex": "#ffff00",
+        "share": 0.0539
+      },
+      {
+        "name": "chartreuse",
+        "hex": "#80ff00",
+        "share": 0.0046
+      },
+      {
+        "name": "green",
+        "hex": "#00ff00",
+        "share": 0.0053
+      },
+      {
+        "name": "spring green",
+        "hex": "#00ff80",
+        "share": 0.0072
+      },
+      {
+        "name": "cyan",
+        "hex": "#00ffff",
+        "share": 0.0011
+      },
+      {
+        "name": "azure",
+        "hex": "#0080ff",
+        "share": 0.0127
+      },
+      {
+        "name": "blue",
+        "hex": "#0000ff",
+        "share": 0.0077
+      },
+      {
+        "name": "violet",
+        "hex": "#8000ff",
+        "share": 0.0006
+      },
+      {
+        "name": "magenta",
+        "hex": "#ff00ff",
+        "share": 0.0006
+      },
+      {
+        "name": "rose",
+        "hex": "#ff0080",
+        "share": 0.0021
+      }
+    ],
+    "neutrals": {
+      "share": 0.6593,
+      "histogram": [
+        {
+          "from": 0,
+          "to": 5,
+          "hex": "#090909",
+          "share": 0.0516
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "hex": "#171717",
+          "share": 0.079
+        },
+        {
+          "from": 10,
+          "to": 15,
+          "hex": "#212121",
+          "share": 0.0659
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "hex": "#2b2b2b",
+          "share": 0.0597
+        },
+        {
+          "from": 20,
+          "to": 25,
+          "hex": "#363636",
+          "share": 0.006
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "hex": "#414141",
+          "share": 0.0091
+        },
+        {
+          "from": 30,
+          "to": 35,
+          "hex": "#4c4c4c",
+          "share": 0.0089
+        },
+        {
+          "from": 35,
+          "to": 40,
+          "hex": "#585858",
+          "share": 0.0094
+        },
+        {
+          "from": 40,
+          "to": 45,
+          "hex": "#646464",
+          "share": 0.0083
+        },
+        {
+          "from": 45,
+          "to": 50,
+          "hex": "#717171",
+          "share": 0.0091
+        },
+        {
+          "from": 50,
+          "to": 55,
+          "hex": "#7d7d7d",
+          "share": 0.0156
+        },
+        {
+          "from": 55,
+          "to": 60,
+          "hex": "#8a8a8a",
+          "share": 0.0238
+        },
+        {
+          "from": 60,
+          "to": 65,
+          "hex": "#979797",
+          "share": 0.0384
+        },
+        {
+          "from": 65,
+          "to": 70,
+          "hex": "#a4a4a4",
+          "share": 0.0572
+        },
+        {
+          "from": 70,
+          "to": 75,
+          "hex": "#b2b2b2",
+          "share": 0.0807
+        },
+        {
+          "from": 75,
+          "to": 80,
+          "hex": "#bfbfbf",
+          "share": 0.0561
+        },
+        {
+          "from": 80,
+          "to": 85,
+          "hex": "#cdcdcd",
+          "share": 0.0261
+        },
+        {
+          "from": 85,
+          "to": 90,
+          "hex": "#dbdbdb",
+          "share": 0.0201
+        },
+        {
+          "from": 90,
+          "to": 95,
+          "hex": "#e9e9e9",
+          "share": 0.017
+        },
+        {
+          "from": 95,
+          "to": 100,
+          "hex": "#f8f8f8",
+          "share": 0.0175
+        }
+      ]
+    },
+    "lightness": 44.92,
+    "chroma": 16,
+    "peakChroma": 35.15,
+    "samples": 9828
+  },
+  "noGps": false,
+  "altText": null,
+  "notes": null
+}

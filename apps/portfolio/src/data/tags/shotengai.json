@@ -1,0 +1,7 @@
+{
+  "id": "shotengai",
+  "name": "shotengai",
+  "description": "a Japanese shopping street, often under a covered arcade",
+  "parent": "covered-street",
+  "photos": [302, 303, 770]
+}

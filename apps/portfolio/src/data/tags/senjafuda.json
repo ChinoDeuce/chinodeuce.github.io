@@ -1,0 +1,7 @@
+{
+  "id": "senjafuda",
+  "name": "senjafuda",
+  "description": "name slips pasted by pilgrims on Japanese temple and shrine buildings",
+  "parent": "prayers",
+  "photos": [350, 466, 509]
+}

@@ -1,0 +1,267 @@
+{
+  "title": "Evolving City",
+  "comment": null,
+  "id": 217,
+  "file": "DSCF3867.jpg",
+  "addedDate": "2026-10-30T05:16:10Z",
+  "camera": "Fujifilm X-T5",
+  "lens": "XF18-135mmF3.5-5.6R LM OIS WR",
+  "aperture": 5.6,
+  "exposure": "1/600",
+  "iso": 125,
+  "focalLength": 66.2,
+  "gpsPosition": "37 deg 35' 1.83\" N, 126 deg 59' 0.48\" E",
+  "customGpsPosition": null,
+  "createDate": "2026:05:17 16:44:43",
+  "customCreateDate": null,
+  "placeName": "Bukchon Hanok Village",
+  "customCity": "Seoul",
+  "customState": null,
+  "customCountry": null,
+  "country": "South Korea",
+  "state": "Seoul",
+  "city": null,
+  "width": 7045,
+  "height": 3963,
+  "images": {
+    "full": "https://cdn.servenupphotos.net/photos/37bdf0ccb38d-dscf3867.jpg",
+    "key": "photos/37bdf0ccb38d-dscf3867.jpg",
+    "xlarge": "https://cdn.servenupphotos.net/photos/37bdf0ccb38d-dscf3867-xlarge.webp",
+    "large": "https://cdn.servenupphotos.net/photos/37bdf0ccb38d-dscf3867-large.webp",
+    "medium": "https://cdn.servenupphotos.net/photos/37bdf0ccb38d-dscf3867-medium.webp",
+    "small": "https://cdn.servenupphotos.net/photos/37bdf0ccb38d-dscf3867-small.webp",
+    "xsmall": "https://cdn.servenupphotos.net/photos/37bdf0ccb38d-dscf3867-xsmall.webp",
+    "preview": "https://cdn.servenupphotos.net/photos/37bdf0ccb38d-dscf3867-preview.webp",
+    "thumbnail": "https://cdn.servenupphotos.net/photos/37bdf0ccb38d-dscf3867-thumbnail.webp?crop=3656,574,3389",
+    "thumbnailpreview": "https://cdn.servenupphotos.net/photos/37bdf0ccb38d-dscf3867-thumbnailpreview.webp?crop=3656,574,3389",
+    "thumbnailcrop": {
+      "x": 3656,
+      "y": 574,
+      "size": 3389,
+      "outputSize": 500
+    }
+  },
+  "isSocialMediaEligible": false,
+  "websiteSpotlight": null,
+  "exifOriginals": {},
+  "manualAperture": false,
+  "spotlightZones": [],
+  "socialPosts": [
+    {
+      "platform": "instagram",
+      "status": "scheduled",
+      "date": "2026-10-27",
+      "url": "",
+      "caption": "",
+      "hashtags": []
+    }
+  ],
+  "reEdit": null,
+  "colors": {
+    "average": {
+      "hex": "#57656a",
+      "lab": {
+        "l": 41.73,
+        "a": -3.87,
+        "b": -4.6
+      },
+      "hcl": {
+        "h": 229.93,
+        "c": 6.01,
+        "l": 41.73
+      }
+    },
+    "buckets": [
+      {
+        "name": "red",
+        "hex": "#ff0000",
+        "share": 0
+      },
+      {
+        "name": "orange",
+        "hex": "#ff8000",
+        "share": 0.0003
+      },
+      {
+        "name": "yellow",
+        "hex": "#ffff00",
+        "share": 0.034
+      },
+      {
+        "name": "chartreuse",
+        "hex": "#80ff00",
+        "share": 0.0289
+      },
+      {
+        "name": "green",
+        "hex": "#00ff00",
+        "share": 0.0104
+      },
+      {
+        "name": "spring green",
+        "hex": "#00ff80",
+        "share": 0.0025
+      },
+      {
+        "name": "cyan",
+        "hex": "#00ffff",
+        "share": 0.0018
+      },
+      {
+        "name": "azure",
+        "hex": "#0080ff",
+        "share": 0.3007
+      },
+      {
+        "name": "blue",
+        "hex": "#0000ff",
+        "share": 0
+      },
+      {
+        "name": "violet",
+        "hex": "#8000ff",
+        "share": 0.0003
+      },
+      {
+        "name": "magenta",
+        "hex": "#ff00ff",
+        "share": 0
+      },
+      {
+        "name": "rose",
+        "hex": "#ff0080",
+        "share": 0
+      }
+    ],
+    "neutrals": {
+      "share": 0.6212,
+      "histogram": [
+        {
+          "from": 0,
+          "to": 5,
+          "hex": "#090909",
+          "share": 0.0957
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "hex": "#171717",
+          "share": 0.0626
+        },
+        {
+          "from": 10,
+          "to": 15,
+          "hex": "#212121",
+          "share": 0.0528
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "hex": "#2b2b2b",
+          "share": 0.0625
+        },
+        {
+          "from": 20,
+          "to": 25,
+          "hex": "#363636",
+          "share": 0.0428
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "hex": "#414141",
+          "share": 0.0325
+        },
+        {
+          "from": 30,
+          "to": 35,
+          "hex": "#4c4c4c",
+          "share": 0.0248
+        },
+        {
+          "from": 35,
+          "to": 40,
+          "hex": "#585858",
+          "share": 0.015
+        },
+        {
+          "from": 40,
+          "to": 45,
+          "hex": "#646464",
+          "share": 0.0096
+        },
+        {
+          "from": 45,
+          "to": 50,
+          "hex": "#717171",
+          "share": 0.0068
+        },
+        {
+          "from": 50,
+          "to": 55,
+          "hex": "#7d7d7d",
+          "share": 0.0037
+        },
+        {
+          "from": 55,
+          "to": 60,
+          "hex": "#8a8a8a",
+          "share": 0.0042
+        },
+        {
+          "from": 60,
+          "to": 65,
+          "hex": "#979797",
+          "share": 0.0026
+        },
+        {
+          "from": 65,
+          "to": 70,
+          "hex": "#a4a4a4",
+          "share": 0.0032
+        },
+        {
+          "from": 70,
+          "to": 75,
+          "hex": "#b2b2b2",
+          "share": 0.0027
+        },
+        {
+          "from": 75,
+          "to": 80,
+          "hex": "#bfbfbf",
+          "share": 0.0011
+        },
+        {
+          "from": 80,
+          "to": 85,
+          "hex": "#cdcdcd",
+          "share": 0.0015
+        },
+        {
+          "from": 85,
+          "to": 90,
+          "hex": "#dbdbdb",
+          "share": 0.0017
+        },
+        {
+          "from": 90,
+          "to": 95,
+          "hex": "#e9e9e9",
+          "share": 0.0637
+        },
+        {
+          "from": 95,
+          "to": 100,
+          "hex": "#f8f8f8",
+          "share": 0.1316
+        }
+      ]
+    },
+    "lightness": 41.73,
+    "chroma": 11.35,
+    "peakChroma": 21.53,
+    "samples": 9975
+  },
+  "notes": "Shows hanok roofs and a pagoda; 'hanok' and 'pagoda' aren't tags, since only 1–2 photos have them.\n\nShows hanok roofs and a pagoda, now tagged 'hanok' and 'pagoda'."
+}

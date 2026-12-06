@@ -1,0 +1,18 @@
+{
+  "id": "focal-length",
+  "kind": "preset",
+  "name": "Focal length",
+  "description": "A dot for each photo, by how far the lens was zoomed.",
+  "order": 4,
+  "group": "technical-details",
+  "graph": {
+    "type": "photos",
+    "x": "focalLength",
+    "measure": "count",
+    "y": "",
+    "split": "",
+    "stacked": false,
+    "sort": "group",
+    "limit": 0
+  }
+}

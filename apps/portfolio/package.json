@@ -1,0 +1,106 @@
+{
+  "name": "@servenup/portfolio",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#components/*": {
+      "types": [
+        "./src/components/*.ts",
+        "./src/components/*.tsx",
+        "./src/components/*/index.ts",
+        "./src/components/*"
+      ],
+      "default": "./src/components/*"
+    },
+    "#routes/*": {
+      "types": [
+        "./src/routes/*.ts",
+        "./src/routes/*.tsx",
+        "./src/routes/*/index.ts",
+        "./src/routes/*"
+      ],
+      "default": "./src/routes/*"
+    },
+    "#utils/*": {
+      "types": [
+        "./src/utils/*.ts",
+        "./src/utils/*.tsx",
+        "./src/utils/*/index.ts",
+        "./src/utils/*"
+      ],
+      "default": "./src/utils/*"
+    },
+    "#photo-previews": "./photo-previews.ts",
+    "#private-notes": "./private-notes.ts",
+    "#routeTree.gen": "./src/routeTree.gen.ts",
+    "#styles.css": "./src/styles.css"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --logLevel warn && cp dist/index.html dist/404.html",
+    "preview": "vite preview",
+    "typecheck": "node ../../scripts/plugins-gen.mjs --lists && tsc --noEmit -p tsconfig.json",
+    "test": "node --import ../../scripts/test-aliases-register.mjs --test --test-reporter=dot src/utils/*.test.ts",
+    "storybook": "storybook dev -p 6007",
+    "build-storybook": "storybook build --quiet"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "catalog:",
+    "@servenup/album-layouts-portfolio": "workspace:*",
+    "@servenup/albums-portfolio": "workspace:*",
+    "@servenup/analytics-portfolio": "workspace:*",
+    "@servenup/bio-portfolio": "workspace:*",
+    "@servenup/books-portfolio": "workspace:*",
+    "@servenup/color-portfolio": "workspace:*",
+    "@servenup/gear-photos-portfolio": "workspace:*",
+    "@servenup/graph-portfolio": "workspace:*",
+    "@servenup/grid-portfolio": "workspace:*",
+    "@servenup/likes-portfolio": "workspace:*",
+    "@servenup/localizations-portfolio": "workspace:*",
+    "@servenup/lucky-portfolio": "workspace:*",
+    "@servenup/maps-portfolio": "workspace:*",
+    "@servenup/metadata-groups-portfolio": "workspace:*",
+    "@servenup/photo-data": "workspace:*",
+    "@servenup/photo-sets-portfolio": "workspace:*",
+    "@servenup/raw-vs-edited-portfolio": "workspace:*",
+    "@servenup/related-photos-portfolio": "workspace:*",
+    "@servenup/shared": "workspace:*",
+    "@servenup/smart-albums-portfolio": "workspace:*",
+    "@servenup/stats-portfolio": "workspace:*",
+    "@servenup/tags-portfolio": "workspace:*",
+    "@servenup/timeline-portfolio": "workspace:*",
+    "@servenup/trips-portfolio": "workspace:*",
+    "@tanstack/react-query": "catalog:",
+    "@tanstack/react-router": "catalog:",
+    "@vis.gl/react-maplibre": "catalog:",
+    "class-variance-authority": "catalog:",
+    "clsx": "catalog:",
+    "date-fns": "catalog:",
+    "lucide-react": "catalog:",
+    "maplibre-gl": "catalog:",
+    "radix-ui": "catalog:",
+    "react": "catalog:",
+    "react-day-picker": "catalog:",
+    "react-dom": "catalog:",
+    "react-markdown": "catalog:",
+    "recharts": "catalog:",
+    "remark-breaks": "catalog:",
+    "tailwind-merge": "catalog:"
+  },
+  "devDependencies": {
+    "@storybook/react-vite": "catalog:",
+    "@tailwindcss/vite": "catalog:",
+    "@tanstack/router-plugin": "catalog:",
+    "@tanstack/virtual-file-routes": "catalog:",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "react-docgen": "catalog:",
+    "storybook": "catalog:",
+    "tailwindcss": "catalog:",
+    "tw-animate-css": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:"
+  }
+}

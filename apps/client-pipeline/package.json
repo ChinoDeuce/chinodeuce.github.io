@@ -1,0 +1,156 @@
+{
+  "name": "@servenup/client-pipeline",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#components/*": {
+      "types": [
+        "./src/components/*.ts",
+        "./src/components/*.tsx",
+        "./src/components/*/index.ts",
+        "./src/components/*"
+      ],
+      "default": "./src/components/*"
+    },
+    "#constants/*": {
+      "types": [
+        "./src/constants/*.ts",
+        "./src/constants/*.tsx",
+        "./src/constants/*/index.ts",
+        "./src/constants/*"
+      ],
+      "default": "./src/constants/*"
+    },
+    "#hooks/*": {
+      "types": [
+        "./src/hooks/*.ts",
+        "./src/hooks/*.tsx",
+        "./src/hooks/*/index.ts",
+        "./src/hooks/*"
+      ],
+      "default": "./src/hooks/*"
+    },
+    "#queries/*": {
+      "types": [
+        "./src/queries/*.ts",
+        "./src/queries/*.tsx",
+        "./src/queries/*/index.ts",
+        "./src/queries/*"
+      ],
+      "default": "./src/queries/*"
+    },
+    "#routes/*": {
+      "types": [
+        "./src/routes/*.ts",
+        "./src/routes/*.tsx",
+        "./src/routes/*/index.ts",
+        "./src/routes/*"
+      ],
+      "default": "./src/routes/*"
+    },
+    "#stores/*": {
+      "types": [
+        "./src/stores/*.ts",
+        "./src/stores/*.tsx",
+        "./src/stores/*/index.ts",
+        "./src/stores/*"
+      ],
+      "default": "./src/stores/*"
+    },
+    "#utils/*": {
+      "types": [
+        "./src/utils/*.ts",
+        "./src/utils/*.tsx",
+        "./src/utils/*/index.ts",
+        "./src/utils/*"
+      ],
+      "default": "./src/utils/*"
+    },
+    "#routeTree.gen": "./src/routeTree.gen.ts",
+    "#styles.css": "./src/styles.css"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --logLevel warn",
+    "preview": "vite preview",
+    "typecheck": "node ../../scripts/plugins-gen.mjs --lists && tsc --noEmit -p tsconfig.json",
+    "test": "node ../../scripts/plugins-gen.mjs --lists && node --import ../../scripts/test-aliases-register.mjs --test --test-reporter=dot src/utils/*.test.ts src/queries/*.test.ts src/stores/*.test.ts",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build --quiet"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "catalog:",
+    "@fontsource/noto-sans-arabic": "catalog:",
+    "@fontsource/noto-sans-jp": "catalog:",
+    "@fontsource/noto-sans-kr": "catalog:",
+    "@servenup/album-layouts-client-pipeline": "workspace:*",
+    "@servenup/albums-client-pipeline": "workspace:*",
+    "@servenup/bio-client-pipeline": "workspace:*",
+    "@servenup/books-client-pipeline": "workspace:*",
+    "@servenup/camera-overrides-client-pipeline": "workspace:*",
+    "@servenup/captions-client-pipeline": "workspace:*",
+    "@servenup/changelog-client-pipeline": "workspace:*",
+    "@servenup/compare-client-pipeline": "workspace:*",
+    "@servenup/face-pixelation-client-pipeline": "workspace:*",
+    "@servenup/gear-photos-client-pipeline": "workspace:*",
+    "@servenup/genres-client-pipeline": "workspace:*",
+    "@servenup/graph-client-pipeline": "workspace:*",
+    "@servenup/grid-client-pipeline": "workspace:*",
+    "@servenup/hermes-client-pipeline": "workspace:*",
+    "@servenup/instagram-client-pipeline": "workspace:*",
+    "@servenup/lenses-client-pipeline": "workspace:*",
+    "@servenup/lightroom-albums-client-pipeline": "workspace:*",
+    "@servenup/likes-client-pipeline": "workspace:*",
+    "@servenup/localizations-client-pipeline": "workspace:*",
+    "@servenup/metadata-groups-client-pipeline": "workspace:*",
+    "@servenup/photo-data": "workspace:*",
+    "@servenup/photo-sets-client-pipeline": "workspace:*",
+    "@servenup/places-client-pipeline": "workspace:*",
+    "@servenup/post-to-instagram-client-pipeline": "workspace:*",
+    "@servenup/printing-client-pipeline": "workspace:*",
+    "@servenup/quality-check-client-pipeline": "workspace:*",
+    "@servenup/raw-vs-edited-client-pipeline": "workspace:*",
+    "@servenup/related-photos-client-pipeline": "workspace:*",
+    "@servenup/shared": "workspace:*",
+    "@servenup/site-spotlight-client-pipeline": "workspace:*",
+    "@servenup/smart-albums-client-pipeline": "workspace:*",
+    "@servenup/tags-client-pipeline": "workspace:*",
+    "@servenup/trips-client-pipeline": "workspace:*",
+    "@tanstack/react-form": "catalog:",
+    "@tanstack/react-query": "catalog:",
+    "@tanstack/react-router": "catalog:",
+    "@tanstack/react-table": "catalog:",
+    "@vis.gl/react-maplibre": "catalog:",
+    "class-variance-authority": "catalog:",
+    "clsx": "catalog:",
+    "date-fns": "catalog:",
+    "lucide-react": "catalog:",
+    "maplibre-gl": "catalog:",
+    "radix-ui": "catalog:",
+    "react": "catalog:",
+    "react-day-picker": "catalog:",
+    "react-dom": "catalog:",
+    "react-markdown": "catalog:",
+    "remark-breaks": "catalog:",
+    "shiki": "catalog:",
+    "tailwind-merge": "catalog:",
+    "zustand": "catalog:"
+  },
+  "devDependencies": {
+    "@storybook/react-vite": "catalog:",
+    "@tailwindcss/vite": "catalog:",
+    "@tanstack/router-plugin": "catalog:",
+    "@tanstack/virtual-file-routes": "catalog:",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "react-docgen": "catalog:",
+    "shadcn": "catalog:",
+    "storybook": "catalog:",
+    "tailwindcss": "catalog:",
+    "tw-animate-css": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:"
+  }
+}

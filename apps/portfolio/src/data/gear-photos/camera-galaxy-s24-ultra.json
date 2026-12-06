@@ -1,0 +1,21 @@
+{
+  "id": "camera-galaxy-s24-ultra",
+  "kind": "camera",
+  "name": "Galaxy S24 Ultra",
+  "image": "https://cdn.servenupphotos.net/gear/37f06d6351b2-samsung-s24-ultra.webp",
+  "original": "https://cdn.servenupphotos.net/gear/originals/06a6a4c99c32-samsung-s24-ultra.jpg",
+  "crop": {
+    "x": -0.26298734455541817,
+    "y": -0.05407881483192545,
+    "width": 1.4898623480813584,
+    "height": 1.109569472067845,
+    "fill": "white"
+  },
+  "subject": {
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+  },
+  "description": ""
+}

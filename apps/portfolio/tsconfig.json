@@ -1,0 +1,19 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "types": ["vite/client", "node"]
+  },
+  "include": [
+    "src",
+    "vite.config.ts",
+    "photo-previews.ts",
+    "private-notes.ts",
+    "../../plugins/*/portfolio/src/**/*.d.ts",
+    ".storybook",
+    "../../plugins/*/portfolio/src/**/*.stories.tsx"
+  ]
+}

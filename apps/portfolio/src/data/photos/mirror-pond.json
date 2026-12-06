@@ -1,0 +1,266 @@
+{
+  "id": 1,
+  "title": "Mirror Pond",
+  "comment": "The dancheong (단청) ceiling of the gazebo in the National Museum of Korea's Mirror Pond.\n\nThis ceiling is one of the first examples of Korean traditional architecture I had a chance to photograph. The bright colors and patterns really stuck out to me as something uniquely Korean, especially given my familiarity with Chinese and Japanese culture. (Turns out that \"dancheong\" is the specific term for that very Korean style.) I took a lot more dancheong photos during this trip, but I think this is the best ceiling photo I ended up getting... and I would attribute that to the reflections from the pond.",
+  "file": "dscf2926.jpg",
+  "addedDate": "2026-10-22T03:18:29Z",
+  "camera": "Fujifilm X-T5",
+  "lens": "XF18-135mmF3.5-5.6R LM OIS WR",
+  "aperture": 5,
+  "exposure": "1/60",
+  "iso": 125,
+  "focalLength": 18,
+  "gpsPosition": "37 deg 31' 21.06\" N, 126 deg 58' 46.24\" E",
+  "customGpsPosition": null,
+  "createDate": "2026:05:16 15:24:10",
+  "customCreateDate": null,
+  "country": "South Korea",
+  "state": "Seoul",
+  "city": null,
+  "width": 7503,
+  "height": 4220,
+  "images": {
+    "full": "https://cdn.servenupphotos.net/photos/55fe37f59656-dscf2926.jpg",
+    "key": "photos/55fe37f59656-dscf2926.jpg",
+    "xlarge": "https://cdn.servenupphotos.net/photos/55fe37f59656-dscf2926-xlarge.webp",
+    "large": "https://cdn.servenupphotos.net/photos/55fe37f59656-dscf2926-large.webp",
+    "medium": "https://cdn.servenupphotos.net/photos/55fe37f59656-dscf2926-medium.webp",
+    "small": "https://cdn.servenupphotos.net/photos/55fe37f59656-dscf2926-small.webp",
+    "xsmall": "https://cdn.servenupphotos.net/photos/55fe37f59656-dscf2926-xsmall.webp",
+    "preview": "https://cdn.servenupphotos.net/photos/55fe37f59656-dscf2926-preview.webp",
+    "thumbnail": "https://cdn.servenupphotos.net/photos/55fe37f59656-dscf2926-thumbnail.webp?crop=1625,0,4220",
+    "thumbnailpreview": "https://cdn.servenupphotos.net/photos/55fe37f59656-dscf2926-thumbnailpreview.webp?crop=1625,0,4220",
+    "thumbnailcrop": {
+      "x": 1625,
+      "y": 0,
+      "size": 4220,
+      "outputSize": 500
+    }
+  },
+  "isSocialMediaEligible": false,
+  "websiteSpotlight": 1,
+  "exifOriginals": {},
+  "manualAperture": false,
+  "placeName": "Mirror Pond",
+  "customCity": "Seoul",
+  "customState": null,
+  "customCountry": null,
+  "spotlightZones": ["homepage"],
+  "socialPosts": [
+    {
+      "platform": "instagram",
+      "status": "scheduled",
+      "date": "2026-10-13",
+      "url": "",
+      "caption": "Mirror Pond\n\n2026.05.16\nFujifilm X-T5, XF18-135mm @ 18mm, 1/60sec, ƒ 5, ISO 125\nMirror Pond, in 국립중앙박물관 (Gungnip Jungang Bangmulgwan)\n\nThe dancheong (단청) ceiling of the gazebo in the National Museum of Korea's Mirror Pond.\n\nThis ceiling is one of the first examples of Korean traditional architecture I had a chance to photograph. The bright colors and patterns really stuck out to me as something uniquely Korean, especially given my familiarity with Chinese and Japanese culture. (Turns out that \"dancheong\" is the specific term for that very Korean style.) I took a lot more dancheong photos during this trip, but I think this is the best ceiling photo I ended up getting... and I would attribute that to the reflections from the pond.",
+      "hashtags": []
+    }
+  ],
+  "reEdit": null,
+  "colors": {
+    "average": {
+      "hex": "#4b4c45",
+      "lab": {
+        "l": 31.96,
+        "a": -1.75,
+        "b": 3.7
+      },
+      "hcl": {
+        "h": 115.23,
+        "c": 4.09,
+        "l": 31.96
+      }
+    },
+    "buckets": [
+      {
+        "name": "red",
+        "hex": "#ff0000",
+        "share": 0.1366
+      },
+      {
+        "name": "orange",
+        "hex": "#ff8000",
+        "share": 0.0032
+      },
+      {
+        "name": "yellow",
+        "hex": "#ffff00",
+        "share": 0.0002
+      },
+      {
+        "name": "chartreuse",
+        "hex": "#80ff00",
+        "share": 0.0045
+      },
+      {
+        "name": "green",
+        "hex": "#00ff00",
+        "share": 0.0068
+      },
+      {
+        "name": "spring green",
+        "hex": "#00ff80",
+        "share": 0.1453
+      },
+      {
+        "name": "cyan",
+        "hex": "#00ffff",
+        "share": 0.1997
+      },
+      {
+        "name": "azure",
+        "hex": "#0080ff",
+        "share": 0.0147
+      },
+      {
+        "name": "blue",
+        "hex": "#0000ff",
+        "share": 0.0022
+      },
+      {
+        "name": "violet",
+        "hex": "#8000ff",
+        "share": 0.0002
+      },
+      {
+        "name": "magenta",
+        "hex": "#ff00ff",
+        "share": 0.0002
+      },
+      {
+        "name": "rose",
+        "hex": "#ff0080",
+        "share": 0.0012
+      }
+    ],
+    "neutrals": {
+      "share": 0.4852,
+      "histogram": [
+        {
+          "from": 0,
+          "to": 5,
+          "hex": "#090909",
+          "share": 0.176
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "hex": "#171717",
+          "share": 0.0909
+        },
+        {
+          "from": 10,
+          "to": 15,
+          "hex": "#212121",
+          "share": 0.0876
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "hex": "#2b2b2b",
+          "share": 0.0664
+        },
+        {
+          "from": 20,
+          "to": 25,
+          "hex": "#363636",
+          "share": 0.0058
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "hex": "#414141",
+          "share": 0.0041
+        },
+        {
+          "from": 30,
+          "to": 35,
+          "hex": "#4c4c4c",
+          "share": 0.0044
+        },
+        {
+          "from": 35,
+          "to": 40,
+          "hex": "#585858",
+          "share": 0.0028
+        },
+        {
+          "from": 40,
+          "to": 45,
+          "hex": "#646464",
+          "share": 0.0026
+        },
+        {
+          "from": 45,
+          "to": 50,
+          "hex": "#717171",
+          "share": 0.002
+        },
+        {
+          "from": 50,
+          "to": 55,
+          "hex": "#7d7d7d",
+          "share": 0.0019
+        },
+        {
+          "from": 55,
+          "to": 60,
+          "hex": "#8a8a8a",
+          "share": 0.0019
+        },
+        {
+          "from": 60,
+          "to": 65,
+          "hex": "#979797",
+          "share": 0.003
+        },
+        {
+          "from": 65,
+          "to": 70,
+          "hex": "#a4a4a4",
+          "share": 0.0025
+        },
+        {
+          "from": 70,
+          "to": 75,
+          "hex": "#b2b2b2",
+          "share": 0.004
+        },
+        {
+          "from": 75,
+          "to": 80,
+          "hex": "#bfbfbf",
+          "share": 0.0034
+        },
+        {
+          "from": 80,
+          "to": 85,
+          "hex": "#cdcdcd",
+          "share": 0.0056
+        },
+        {
+          "from": 85,
+          "to": 90,
+          "hex": "#dbdbdb",
+          "share": 0.0075
+        },
+        {
+          "from": 90,
+          "to": 95,
+          "hex": "#e9e9e9",
+          "share": 0.0078
+        },
+        {
+          "from": 95,
+          "to": 100,
+          "hex": "#f8f8f8",
+          "share": 0.0048
+        }
+      ]
+    },
+    "lightness": 31.96,
+    "chroma": 17.64,
+    "peakChroma": 31.74,
+    "samples": 9900
+  }
+}

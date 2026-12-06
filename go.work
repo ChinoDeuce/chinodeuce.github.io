@@ -1,0 +1,44 @@
+// The Go modules built together: the be-pipeline host and, as they're added, each plugin's
+// be-pipeline part (.claude/skills/plugin-architecture/SKILL.md).
+go 1.26.0
+
+use (
+	./apps/be-pipeline
+	./plugins/album-layouts/be-pipeline
+	./plugins/albums/be-pipeline
+	./plugins/analytics/be-pipeline
+	./plugins/bio/be-pipeline
+	./plugins/books/be-pipeline
+	./plugins/camera-overrides/be-pipeline
+	./plugins/captions/be-pipeline
+	./plugins/changelog/be-pipeline
+	./plugins/color/be-pipeline
+	./plugins/compare/be-pipeline
+	./plugins/face-pixelation/be-pipeline
+	./plugins/gear-photos/be-pipeline
+	./plugins/genres/be-pipeline
+	./plugins/graph/be-pipeline
+	./plugins/grid/be-pipeline
+	./plugins/hermes/be-pipeline
+	./plugins/instagram/be-pipeline
+	./plugins/lenses/be-pipeline
+	./plugins/likes/be-pipeline
+	./plugins/localizations/be-pipeline
+	./plugins/lucky/be-pipeline
+	./plugins/maps/be-pipeline
+	./plugins/metadata-groups/be-pipeline
+	./plugins/photo-sets/be-pipeline
+	./plugins/places/be-pipeline
+	./plugins/lightroom-albums/be-pipeline
+	./plugins/post-to-instagram/be-pipeline
+	./plugins/printing/be-pipeline
+	./plugins/quality-check/be-pipeline
+	./plugins/raw-vs-edited/be-pipeline
+	./plugins/related-photos/be-pipeline
+	./plugins/site-spotlight/be-pipeline
+	./plugins/smart-albums/be-pipeline
+	./plugins/stats/be-pipeline
+	./plugins/tags/be-pipeline
+	./plugins/timeline/be-pipeline
+	./plugins/trips/be-pipeline
+)

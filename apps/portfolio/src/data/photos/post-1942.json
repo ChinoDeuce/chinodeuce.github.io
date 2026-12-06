@@ -1,0 +1,263 @@
+{
+  "title": "Heart in the Park",
+  "comment": null,
+  "id": 115,
+  "file": "post-1942.jpg",
+  "addedDate": "2026-11-22T01:25:00Z",
+  "camera": "Canon EOS REBEL T3i",
+  "lens": "EF-S18-55mm f/3.5-5.6 IS II",
+  "aperture": 5,
+  "exposure": "1/50",
+  "iso": 100,
+  "focalLength": 46,
+  "gpsPosition": "41 deg 7' 18.03\" N, 73 deg 29' 20.73\" W",
+  "customGpsPosition": null,
+  "createDate": "2016:06:18 04:29:10",
+  "customCreateDate": null,
+  "placeName": null,
+  "customCity": null,
+  "customState": null,
+  "customCountry": null,
+  "country": "United States of America",
+  "state": "Connecticut",
+  "city": "New Canaan",
+  "width": 5184,
+  "height": 3456,
+  "images": {
+    "full": "https://cdn.servenupphotos.net/photos/5a3b435d380f-post-1942.jpg",
+    "key": "photos/5a3b435d380f-post-1942.jpg",
+    "xlarge": "https://cdn.servenupphotos.net/photos/5a3b435d380f-post-1942-xlarge.webp",
+    "large": "https://cdn.servenupphotos.net/photos/5a3b435d380f-post-1942-large.webp",
+    "medium": "https://cdn.servenupphotos.net/photos/5a3b435d380f-post-1942-medium.webp",
+    "small": "https://cdn.servenupphotos.net/photos/5a3b435d380f-post-1942-small.webp",
+    "xsmall": "https://cdn.servenupphotos.net/photos/5a3b435d380f-post-1942-xsmall.webp",
+    "preview": "https://cdn.servenupphotos.net/photos/5a3b435d380f-post-1942-preview.webp",
+    "thumbnail": "https://cdn.servenupphotos.net/photos/5a3b435d380f-post-1942-thumbnail.webp",
+    "thumbnailpreview": "https://cdn.servenupphotos.net/photos/5a3b435d380f-post-1942-thumbnailpreview.webp",
+    "thumbnailcrop": {
+      "x": 864,
+      "y": 0,
+      "size": 3456,
+      "outputSize": 500
+    }
+  },
+  "isSocialMediaEligible": false,
+  "websiteSpotlight": null,
+  "exifOriginals": {},
+  "manualAperture": false,
+  "spotlightZones": [],
+  "socialPosts": [],
+  "reEdit": {
+    "reason": "Crop to 16:9",
+    "date": "2026-11-15"
+  },
+  "colors": {
+    "average": {
+      "hex": "#3f3c4c",
+      "lab": {
+        "l": 26.19,
+        "a": 5.19,
+        "b": -9.09
+      },
+      "hcl": {
+        "h": 299.74,
+        "c": 10.47,
+        "l": 26.19
+      }
+    },
+    "buckets": [
+      {
+        "name": "red",
+        "hex": "#ff0000",
+        "share": 0.0044
+      },
+      {
+        "name": "orange",
+        "hex": "#ff8000",
+        "share": 0.001
+      },
+      {
+        "name": "yellow",
+        "hex": "#ffff00",
+        "share": 0.0044
+      },
+      {
+        "name": "chartreuse",
+        "hex": "#80ff00",
+        "share": 0.018
+      },
+      {
+        "name": "green",
+        "hex": "#00ff00",
+        "share": 0.0122
+      },
+      {
+        "name": "spring green",
+        "hex": "#00ff80",
+        "share": 0.0169
+      },
+      {
+        "name": "cyan",
+        "hex": "#00ffff",
+        "share": 0.0301
+      },
+      {
+        "name": "azure",
+        "hex": "#0080ff",
+        "share": 0.0317
+      },
+      {
+        "name": "blue",
+        "hex": "#0000ff",
+        "share": 0.1462
+      },
+      {
+        "name": "violet",
+        "hex": "#8000ff",
+        "share": 0.0796
+      },
+      {
+        "name": "magenta",
+        "hex": "#ff00ff",
+        "share": 0.0468
+      },
+      {
+        "name": "rose",
+        "hex": "#ff0080",
+        "share": 0.0494
+      }
+    ],
+    "neutrals": {
+      "share": 0.5592,
+      "histogram": [
+        {
+          "from": 0,
+          "to": 5,
+          "hex": "#090909",
+          "share": 0.0533
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "hex": "#171717",
+          "share": 0.1245
+        },
+        {
+          "from": 10,
+          "to": 15,
+          "hex": "#212121",
+          "share": 0.1552
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "hex": "#2b2b2b",
+          "share": 0.1441
+        },
+        {
+          "from": 20,
+          "to": 25,
+          "hex": "#363636",
+          "share": 0.0146
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "hex": "#414141",
+          "share": 0.0141
+        },
+        {
+          "from": 30,
+          "to": 35,
+          "hex": "#4c4c4c",
+          "share": 0.0112
+        },
+        {
+          "from": 35,
+          "to": 40,
+          "hex": "#585858",
+          "share": 0.0062
+        },
+        {
+          "from": 40,
+          "to": 45,
+          "hex": "#646464",
+          "share": 0.0035
+        },
+        {
+          "from": 45,
+          "to": 50,
+          "hex": "#717171",
+          "share": 0.0015
+        },
+        {
+          "from": 50,
+          "to": 55,
+          "hex": "#7d7d7d",
+          "share": 0.0005
+        },
+        {
+          "from": 55,
+          "to": 60,
+          "hex": "#8a8a8a",
+          "share": 0.0005
+        },
+        {
+          "from": 60,
+          "to": 65,
+          "hex": "#979797",
+          "share": 0.0003
+        },
+        {
+          "from": 65,
+          "to": 70,
+          "hex": "#a4a4a4",
+          "share": 0.0003
+        },
+        {
+          "from": 70,
+          "to": 75,
+          "hex": "#b2b2b2",
+          "share": 0.0004
+        },
+        {
+          "from": 75,
+          "to": 80,
+          "hex": "#bfbfbf",
+          "share": 0.0009
+        },
+        {
+          "from": 80,
+          "to": 85,
+          "hex": "#cdcdcd",
+          "share": 0.0008
+        },
+        {
+          "from": 85,
+          "to": 90,
+          "hex": "#dbdbdb",
+          "share": 0.0065
+        },
+        {
+          "from": 90,
+          "to": 95,
+          "hex": "#e9e9e9",
+          "share": 0.0077
+        },
+        {
+          "from": 95,
+          "to": 100,
+          "hex": "#f8f8f8",
+          "share": 0.0132
+        }
+      ]
+    },
+    "lightness": 26.19,
+    "chroma": 17.24,
+    "peakChroma": 24.86,
+    "samples": 9801
+  },
+  "notes": "Shows a wreath; 'wreath' isn't a tag, since only 1 photo has one.\n\nQuality Check (aspect ratio): the Small version is 500 × 333 (3:2), not the 16:9 crop for a landscape photo.",
+  "noGps": false,
+  "altText": null
+}

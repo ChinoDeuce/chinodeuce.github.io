@@ -1,0 +1,40 @@
+{
+  "name": "servenupphotos",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm photos:local && concurrently -n docker,portfolio -c blue,green \"pnpm run dev:docker\" \"pnpm run dev:portfolio\"",
+    "dev:docker": "pnpm photos:local && docker compose -f docker-compose.dev.yml up --build --watch",
+    "dev:portfolio": "pnpm --filter @servenup/portfolio dev",
+    "photos:local": "node scripts/combine-photo-data.mjs",
+    "shot": "node scripts/screenshot.mjs",
+    "plugins:gen": "node scripts/plugins-gen.mjs",
+    "docs:gen": "node scripts/docs-gen.mjs",
+    "dev:pipeline": "concurrently -n be,bff,client -c blue,magenta,green \"pnpm run dev:be\" \"pnpm --filter @servenup/bff-pipeline dev\" \"pnpm --filter @servenup/client-pipeline dev\"",
+    "dev:be": "cd apps/be-pipeline && go run ./cmd/api",
+    "build": "pnpm -r build",
+    "test": "pnpm --filter @servenup/shared --filter @servenup/portfolio --filter @servenup/client-pipeline --filter @servenup/bff-pipeline --filter \"./plugins/*/*\" test",
+    "lint": "oxlint --quiet",
+    "lint:warnings": "oxlint",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
+    "typecheck": "node scripts/plugins-gen.mjs --lists && pnpm -r typecheck",
+    "fallow": "fallow --dupes-baseline fallow-baseline/dupes.json --summary || fallow --dupes-baseline fallow-baseline/dupes.json",
+    "fallow:coverage": "rm -rf coverage && NODE_V8_COVERAGE=\"$PWD/coverage\" pnpm test && fallow health --coverage coverage",
+    "check:fallow-baseline": "fallow dupes --save-baseline fallow-baseline/dupes.json && oxfmt fallow-baseline",
+    "check:without-plugins": "node scripts/without-plugins.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "catalog:",
+    "fallow": "catalog:",
+    "oxfmt": "catalog:",
+    "oxlint": "catalog:",
+    "playwright-core": "catalog:",
+    "typescript": "catalog:"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@10.28.0"
+}

@@ -1,0 +1,286 @@
+{
+  "title": "Namsan Park Overlook",
+  "comment": null,
+  "id": 267,
+  "file": "DSCF7116.jpg",
+  "addedDate": "2026-10-23T23:42:14Z",
+  "camera": "Fujifilm X-T5",
+  "lens": "XF18-135mmF3.5-5.6R LM OIS WR",
+  "aperture": 5.6,
+  "exposure": "1/600",
+  "iso": 125,
+  "focalLength": 23.3,
+  "gpsPosition": "37 deg 32' 59.72\" N, 126 deg 59' 10.05\" E",
+  "customGpsPosition": null,
+  "createDate": "2026:05:24 15:44:42",
+  "customCreateDate": null,
+  "placeName": "namsan-dulle-gil-trail",
+  "customCity": "Seoul",
+  "customState": null,
+  "customCountry": null,
+  "country": "South Korea",
+  "state": "Seoul",
+  "city": null,
+  "width": 7086,
+  "height": 3986,
+  "images": {
+    "full": "https://cdn.servenupphotos.net/photos/6a45778199ce-dscf7116.jpg",
+    "key": "photos/6a45778199ce-dscf7116.jpg",
+    "xlarge": "https://cdn.servenupphotos.net/photos/6a45778199ce-dscf7116-xlarge.webp?faces=mwbb0266",
+    "large": "https://cdn.servenupphotos.net/photos/6a45778199ce-dscf7116-large.webp?faces=mwbb0266",
+    "medium": "https://cdn.servenupphotos.net/photos/6a45778199ce-dscf7116-medium.webp?faces=mwbb0266",
+    "small": "https://cdn.servenupphotos.net/photos/6a45778199ce-dscf7116-small.webp?faces=mwbb0266",
+    "xsmall": "https://cdn.servenupphotos.net/photos/6a45778199ce-dscf7116-xsmall.webp?faces=mwbb0266",
+    "preview": "https://cdn.servenupphotos.net/photos/6a45778199ce-dscf7116-preview.webp?faces=mwbb0266",
+    "thumbnail": "https://cdn.servenupphotos.net/photos/6a45778199ce-dscf7116-thumbnail.webp?crop=2379,0,3986&faces=mwbb0266",
+    "thumbnailpreview": "https://cdn.servenupphotos.net/photos/6a45778199ce-dscf7116-thumbnailpreview.webp?crop=2379,0,3986&faces=mwbb0266",
+    "thumbnailcrop": {
+      "x": 2379,
+      "y": 0,
+      "size": 3986,
+      "outputSize": 500
+    }
+  },
+  "isSocialMediaEligible": false,
+  "websiteSpotlight": null,
+  "exifOriginals": {},
+  "manualAperture": false,
+  "spotlightZones": [],
+  "socialPosts": [],
+  "reEdit": null,
+  "colors": {
+    "average": {
+      "hex": "#888c8e",
+      "lab": {
+        "l": 58.11,
+        "a": -1.12,
+        "b": -1.62
+      },
+      "hcl": {
+        "h": 235.24,
+        "c": 1.97,
+        "l": 58.11
+      }
+    },
+    "buckets": [
+      {
+        "name": "red",
+        "hex": "#ff0000",
+        "share": 0.0005
+      },
+      {
+        "name": "orange",
+        "hex": "#ff8000",
+        "share": 0.0036
+      },
+      {
+        "name": "yellow",
+        "hex": "#ffff00",
+        "share": 0.0071
+      },
+      {
+        "name": "chartreuse",
+        "hex": "#80ff00",
+        "share": 0.0169
+      },
+      {
+        "name": "green",
+        "hex": "#00ff00",
+        "share": 0.0008
+      },
+      {
+        "name": "spring green",
+        "hex": "#00ff80",
+        "share": 0.0002
+      },
+      {
+        "name": "cyan",
+        "hex": "#00ffff",
+        "share": 0
+      },
+      {
+        "name": "azure",
+        "hex": "#0080ff",
+        "share": 0.0749
+      },
+      {
+        "name": "blue",
+        "hex": "#0000ff",
+        "share": 0.0072
+      },
+      {
+        "name": "violet",
+        "hex": "#8000ff",
+        "share": 0.0003
+      },
+      {
+        "name": "magenta",
+        "hex": "#ff00ff",
+        "share": 0
+      },
+      {
+        "name": "rose",
+        "hex": "#ff0080",
+        "share": 0
+      }
+    ],
+    "neutrals": {
+      "share": 0.8885,
+      "histogram": [
+        {
+          "from": 0,
+          "to": 5,
+          "hex": "#090909",
+          "share": 0.087
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "hex": "#171717",
+          "share": 0.0751
+        },
+        {
+          "from": 10,
+          "to": 15,
+          "hex": "#212121",
+          "share": 0.0594
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "hex": "#2b2b2b",
+          "share": 0.0444
+        },
+        {
+          "from": 20,
+          "to": 25,
+          "hex": "#363636",
+          "share": 0.0352
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "hex": "#414141",
+          "share": 0.0319
+        },
+        {
+          "from": 30,
+          "to": 35,
+          "hex": "#4c4c4c",
+          "share": 0.0249
+        },
+        {
+          "from": 35,
+          "to": 40,
+          "hex": "#585858",
+          "share": 0.0172
+        },
+        {
+          "from": 40,
+          "to": 45,
+          "hex": "#646464",
+          "share": 0.0115
+        },
+        {
+          "from": 45,
+          "to": 50,
+          "hex": "#717171",
+          "share": 0.009
+        },
+        {
+          "from": 50,
+          "to": 55,
+          "hex": "#7d7d7d",
+          "share": 0.0068
+        },
+        {
+          "from": 55,
+          "to": 60,
+          "hex": "#8a8a8a",
+          "share": 0.0064
+        },
+        {
+          "from": 60,
+          "to": 65,
+          "hex": "#979797",
+          "share": 0.0035
+        },
+        {
+          "from": 65,
+          "to": 70,
+          "hex": "#a4a4a4",
+          "share": 0.003
+        },
+        {
+          "from": 70,
+          "to": 75,
+          "hex": "#b2b2b2",
+          "share": 0.0028
+        },
+        {
+          "from": 75,
+          "to": 80,
+          "hex": "#bfbfbf",
+          "share": 0.0042
+        },
+        {
+          "from": 80,
+          "to": 85,
+          "hex": "#cdcdcd",
+          "share": 0.0079
+        },
+        {
+          "from": 85,
+          "to": 90,
+          "hex": "#dbdbdb",
+          "share": 0.0105
+        },
+        {
+          "from": 90,
+          "to": 95,
+          "hex": "#e9e9e9",
+          "share": 0.101
+        },
+        {
+          "from": 95,
+          "to": 100,
+          "hex": "#f8f8f8",
+          "share": 0.3467
+        }
+      ]
+    },
+    "lightness": 58.11,
+    "chroma": 5.59,
+    "peakChroma": 12.85,
+    "samples": 9768
+  },
+  "faces": [
+    {
+      "x": 4724,
+      "y": 2112,
+      "width": 97,
+      "height": 117,
+      "blocks": 4,
+      "shape": "circle",
+      "edge": "blocks"
+    },
+    {
+      "x": 5293,
+      "y": 2183,
+      "width": 84,
+      "height": 98,
+      "blocks": 5,
+      "shape": "circle",
+      "edge": "blocks"
+    },
+    {
+      "x": 6003,
+      "y": 2317,
+      "width": 117,
+      "height": 148,
+      "blocks": 5,
+      "shape": "circle",
+      "edge": "blocks"
+    }
+  ]
+}

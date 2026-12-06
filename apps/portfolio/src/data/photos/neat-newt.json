@@ -1,0 +1,261 @@
+{
+  "title": "Neat Newt",
+  "comment": null,
+  "id": 90,
+  "file": "IMG_2142.jpg",
+  "addedDate": "2026-10-23T19:01:30Z",
+  "camera": "Canon EOS 80D",
+  "lens": "EF-S35mm f/2.8 MACRO IS STM",
+  "aperture": 8,
+  "exposure": "1/100",
+  "iso": 1000,
+  "focalLength": 35,
+  "gpsPosition": "41 deg 14' 13.64\" N, 73 deg 23' 44.79\" W",
+  "customGpsPosition": null,
+  "createDate": "2018:10:06 15:35:31",
+  "customCreateDate": null,
+  "placeName": "Devil's Den State Park",
+  "customCity": "Weston",
+  "customState": null,
+  "customCountry": "United States",
+  "country": "United States",
+  "state": "Connecticut",
+  "city": "Weston",
+  "width": 5151,
+  "height": 3032,
+  "images": {
+    "full": "https://cdn.servenupphotos.net/photos/0b1540323e6a-img-2142.jpg",
+    "key": "photos/0b1540323e6a-img-2142.jpg",
+    "xlarge": "https://cdn.servenupphotos.net/photos/0b1540323e6a-img-2142-xlarge.webp",
+    "large": "https://cdn.servenupphotos.net/photos/0b1540323e6a-img-2142-large.webp",
+    "medium": "https://cdn.servenupphotos.net/photos/0b1540323e6a-img-2142-medium.webp",
+    "small": "https://cdn.servenupphotos.net/photos/0b1540323e6a-img-2142-small.webp",
+    "xsmall": "https://cdn.servenupphotos.net/photos/0b1540323e6a-img-2142-xsmall.webp",
+    "preview": "https://cdn.servenupphotos.net/photos/0b1540323e6a-img-2142-preview.webp",
+    "thumbnail": "https://cdn.servenupphotos.net/photos/0b1540323e6a-img-2142-thumbnail.webp?crop=556,0,3032",
+    "thumbnailpreview": "https://cdn.servenupphotos.net/photos/0b1540323e6a-img-2142-thumbnailpreview.webp?crop=556,0,3032",
+    "thumbnailcrop": {
+      "x": 556,
+      "y": 0,
+      "size": 3032,
+      "outputSize": 500
+    }
+  },
+  "isSocialMediaEligible": false,
+  "websiteSpotlight": null,
+  "exifOriginals": {},
+  "manualAperture": false,
+  "spotlightZones": [],
+  "socialPosts": [],
+  "reEdit": {
+    "reason": "Crop to 16:9",
+    "date": "2026-11-15"
+  },
+  "colors": {
+    "average": {
+      "hex": "#4c3f3d",
+      "lab": {
+        "l": 27.9,
+        "a": 5.53,
+        "b": 3.35
+      },
+      "hcl": {
+        "h": 31.2,
+        "c": 6.47,
+        "l": 27.9
+      }
+    },
+    "buckets": [
+      {
+        "name": "red",
+        "hex": "#ff0000",
+        "share": 0.0133
+      },
+      {
+        "name": "orange",
+        "hex": "#ff8000",
+        "share": 0.1545
+      },
+      {
+        "name": "yellow",
+        "hex": "#ffff00",
+        "share": 0.001
+      },
+      {
+        "name": "chartreuse",
+        "hex": "#80ff00",
+        "share": 0.0029
+      },
+      {
+        "name": "green",
+        "hex": "#00ff00",
+        "share": 0.0013
+      },
+      {
+        "name": "spring green",
+        "hex": "#00ff80",
+        "share": 0.0001
+      },
+      {
+        "name": "cyan",
+        "hex": "#00ffff",
+        "share": 0
+      },
+      {
+        "name": "azure",
+        "hex": "#0080ff",
+        "share": 0.0045
+      },
+      {
+        "name": "blue",
+        "hex": "#0000ff",
+        "share": 0.0045
+      },
+      {
+        "name": "violet",
+        "hex": "#8000ff",
+        "share": 0.0042
+      },
+      {
+        "name": "magenta",
+        "hex": "#ff00ff",
+        "share": 0.0021
+      },
+      {
+        "name": "rose",
+        "hex": "#ff0080",
+        "share": 0.0047
+      }
+    ],
+    "neutrals": {
+      "share": 0.8069,
+      "histogram": [
+        {
+          "from": 0,
+          "to": 5,
+          "hex": "#090909",
+          "share": 0.079
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "hex": "#171717",
+          "share": 0.0797
+        },
+        {
+          "from": 10,
+          "to": 15,
+          "hex": "#212121",
+          "share": 0.0909
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "hex": "#2b2b2b",
+          "share": 0.1006
+        },
+        {
+          "from": 20,
+          "to": 25,
+          "hex": "#363636",
+          "share": 0.0867
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "hex": "#414141",
+          "share": 0.072
+        },
+        {
+          "from": 30,
+          "to": 35,
+          "hex": "#4c4c4c",
+          "share": 0.0608
+        },
+        {
+          "from": 35,
+          "to": 40,
+          "hex": "#585858",
+          "share": 0.0545
+        },
+        {
+          "from": 40,
+          "to": 45,
+          "hex": "#646464",
+          "share": 0.0458
+        },
+        {
+          "from": 45,
+          "to": 50,
+          "hex": "#717171",
+          "share": 0.0401
+        },
+        {
+          "from": 50,
+          "to": 55,
+          "hex": "#7d7d7d",
+          "share": 0.0327
+        },
+        {
+          "from": 55,
+          "to": 60,
+          "hex": "#8a8a8a",
+          "share": 0.0242
+        },
+        {
+          "from": 60,
+          "to": 65,
+          "hex": "#979797",
+          "share": 0.0181
+        },
+        {
+          "from": 65,
+          "to": 70,
+          "hex": "#a4a4a4",
+          "share": 0.0131
+        },
+        {
+          "from": 70,
+          "to": 75,
+          "hex": "#b2b2b2",
+          "share": 0.0074
+        },
+        {
+          "from": 75,
+          "to": 80,
+          "hex": "#bfbfbf",
+          "share": 0.0014
+        },
+        {
+          "from": 80,
+          "to": 85,
+          "hex": "#cdcdcd",
+          "share": 0
+        },
+        {
+          "from": 85,
+          "to": 90,
+          "hex": "#dbdbdb",
+          "share": 0
+        },
+        {
+          "from": 90,
+          "to": 95,
+          "hex": "#e9e9e9",
+          "share": 0
+        },
+        {
+          "from": 95,
+          "to": 100,
+          "hex": "#f8f8f8",
+          "share": 0
+        }
+      ]
+    },
+    "lightness": 27.9,
+    "chroma": 10.8,
+    "peakChroma": 31.1,
+    "samples": 9804
+  },
+  "notes": "Shows a newt; 'newts' and 'amphibians' aren't tags, since only 1–2 photos have them.\n\nQuality Check (aspect ratio): the Small version is 500 × 294 (1.70:1), not the 16:9 crop for a landscape photo."
+}

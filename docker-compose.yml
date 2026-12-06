@@ -1,0 +1,48 @@
+# Photo pipeline: run locally or on a Raspberry Pi (arm64) with `docker compose up -d --build`.
+# Only the BFF is exposed; the Go backend is reachable on the internal network only.
+services:
+  be-pipeline:
+    build:
+      # The repository root, so the build sees go.work and the plugins' Go parts.
+      context: .
+      dockerfile: apps/be-pipeline/Dockerfile
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PORT: "8081"
+      REPO_DIR: /repo
+      # Hermes Agent's API server on this machine, for the Hermes plugin (plugins/hermes/docs/README.md).
+      HERMES_URL: ${HERMES_URL:-http://host.docker.internal:8642}
+    # Lets host.docker.internal reach this machine on Linux too, as Docker Desktop already does.
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - pipeline-data:/data
+      # The photo data in this clone, reused instead of downloaded from GitHub when it matches.
+      - ./apps/portfolio/src/data:/repo/apps/portfolio/src/data:ro
+    restart: unless-stopped
+
+  bff-pipeline:
+    build:
+      context: .
+      dockerfile: apps/bff-pipeline/Dockerfile
+    environment:
+      PORT: "8080"
+      API_URL: http://be-pipeline:8081
+      # From .env, for the routes the BFF answers itself (docs/bff-routes.md): the basemap key, the area search's servers and the transit look-ups'.
+      CARTO_KEY: ${CARTO_KEY:-}
+      NOMINATIM_URL: ${NOMINATIM_URL:-}
+      WIKIDATA_URL: ${WIKIDATA_URL:-}
+      OVERPASS_URL: ${OVERPASS_URL:-}
+      PHOTON_URL: ${PHOTON_URL:-}
+      TRANSITLAND_API_KEY: ${TRANSITLAND_API_KEY:-}
+      TRANSITLAND_URL: ${TRANSITLAND_URL:-}
+    ports:
+      - "${PIPELINE_PORT:-8080}:8080"
+    depends_on:
+      - be-pipeline
+    restart: unless-stopped
+
+volumes:
+  pipeline-data:

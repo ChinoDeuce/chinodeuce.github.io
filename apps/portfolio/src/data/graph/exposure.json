@@ -1,0 +1,18 @@
+{
+  "id": "exposure",
+  "kind": "preset",
+  "name": "Exposure",
+  "description": "A dot for each photo, by how long the shutter was open.",
+  "order": 2,
+  "group": "technical-details",
+  "graph": {
+    "type": "photos",
+    "x": "exposure",
+    "measure": "count",
+    "y": "",
+    "split": "",
+    "stacked": false,
+    "sort": "group",
+    "limit": 0
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "dupes",
+  "clone_groups": [
+    "apps/client-pipeline/src/components/gallery/gallery-sort.tsx:86-101|apps/client-pipeline/src/components/in-flight-sort.tsx:62-77",
+    "apps/client-pipeline/src/components/dashboard/needs-attention-table.tsx:97-103|apps/portfolio/src/components/photo-table.tsx:213-219"
+  ],
+  "clone_fingerprints": ["dup:dbbf9836:2", "dup:b7a6a520:2"],
+  "normalized_clone_fingerprints": ["dup:cbe402bb:2", "dup:6de71e00:2"]
+}

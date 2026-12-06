@@ -1,0 +1,83 @@
+{
+  "$schema": "https://raw.githubusercontent.com/fallow-rs/fallow/main/schema.json",
+  "entry": [
+    "scripts/checks/*.mjs",
+    "scripts/lint/rules/*.mjs",
+    "scripts/migrations/*.mjs",
+    "scripts/reference/*.mjs",
+    "plugins/*/portfolio/vite.ts",
+    "scripts/storybook-api.mjs"
+  ],
+  "ignorePatterns": ["**/routeTree.gen.ts", "plugins/*/be-pipeline/**"],
+  "ignoreDependencies": [
+    "@fontsource/noto-sans-arabic",
+    "@fontsource/noto-sans-jp",
+    "@fontsource/noto-sans-kr",
+    "@servenup/*-client-pipeline",
+    "@servenup/*-portfolio"
+  ],
+  "ignoreExports": [
+    {
+      "file": "apps/*/src/components/ui/**",
+      "exports": ["*"]
+    },
+    {
+      "file": "shared/components/ui/**",
+      "exports": ["*"]
+    }
+  ],
+  "duplicates": {
+    "ignore": [
+      "apps/*/src/components/ui/**",
+      "apps/*/src/styles.css",
+      "apps/*/src/main.tsx",
+      "shared/components/ui/**"
+    ]
+  },
+  "health": {
+    "ignore": ["apps/*/src/components/ui/**", "shared/components/ui/**"]
+  },
+  "boundaries": {
+    "zones": [
+      {
+        "name": "plugin-lists",
+        "patterns": ["apps/*/src/**/plugins.gen.ts", "apps/*/src/**/plugins.gen.tsx"]
+      },
+      {
+        "name": "photo-data",
+        "patterns": ["apps/portfolio/src/data/**"]
+      },
+      {
+        "name": "shared",
+        "patterns": ["shared/**"]
+      },
+      {
+        "name": "hosts",
+        "autoDiscover": ["apps"]
+      },
+      {
+        "name": "plugins",
+        "autoDiscover": ["plugins"],
+        "patterns": ["plugins/**"]
+      }
+    ],
+    "rules": [
+      {
+        "from": "plugin-lists",
+        "allow": ["plugins", "hosts", "shared", "photo-data"]
+      },
+      {
+        "from": "shared",
+        "allow": ["photo-data"]
+      },
+      {
+        "from": "hosts",
+        "allow": ["shared", "plugin-lists", "photo-data"]
+      },
+      {
+        "from": "plugins",
+        "allow": ["hosts", "shared", "photo-data"]
+      }
+    ]
+  }
+}

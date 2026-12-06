@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 100,
+  "proseWrap": "never",
+  "sortImports": {
+    "internalPattern": ["#", "@servenup/"],
+    "newlinesBetween": false
+  },
+  "ignorePatterns": ["**/routeTree.gen.ts", "**/*.gen.ts", "pnpm-lock.yaml", "**/testdata/**"],
+  "overrides": [
+    {
+      "files": ["apps/*/src/**/*.md"],
+      "options": {
+        "proseWrap": "preserve"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "@servenup/bff-pipeline",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#env": {
+      "types": "./src/env.ts",
+      "source": "./src/env.ts",
+      "default": "./dist/env.js"
+    },
+    "#routes/*": {
+      "types": "./src/routes/*",
+      "source": "./src/routes/*",
+      "default": "./dist/routes/*"
+    },
+    "#utils/*": {
+      "types": "./src/utils/*",
+      "source": "./src/utils/*",
+      "default": "./dist/utils/*"
+    }
+  },
+  "scripts": {
+    "dev": "tsx watch --conditions=source src/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "tsx --conditions=source --test --test-reporter=dot src/utils/*.test.ts"
+  },
+  "dependencies": {
+    "@fastify/compress": "catalog:",
+    "@fastify/static": "catalog:",
+    "fastify": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "tsx": "catalog:",
+    "typescript": "catalog:"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "id": "letters",
+  "name": "letters",
+  "description": "individual letters and characters of any script",
+  "parent": "typography",
+  "photos": [84, 101, 391, 720, 928]
+}

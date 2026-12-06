@@ -1,0 +1,10 @@
+{
+  "id": "homepage-spotlight",
+  "name": "Homepage Spotlight",
+  "description": "The photos that fade in and out behind the homepage.",
+  "parent": null,
+  "order": 1,
+  "spotlightZones": ["homepage"],
+  "photoOrder": [1, 344, 356, 7, 118, 268, 262, 335, 355, 311],
+  "photos": [1, 7, 118, 187, 262, 268, 311, 335, 344, 355, 356, 902]
+}

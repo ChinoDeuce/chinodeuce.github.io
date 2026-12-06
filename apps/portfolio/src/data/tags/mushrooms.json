@@ -1,0 +1,7 @@
+{
+  "id": "mushrooms",
+  "name": "mushrooms",
+  "description": "capped mushrooms and toadstools",
+  "parent": "fungi",
+  "photos": [8, 85, 91, 92, 286, 287]
+}

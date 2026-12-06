@@ -1,0 +1,7 @@
+{
+  "id": "kawara",
+  "name": "kawara",
+  "description": "traditional Japanese fired-clay roof tiles laid in interlocking wavy rows",
+  "parent": "rooftops",
+  "photos": [311, 451, 464, 500, 506, 745, 748, 775, 779, 788, 808, 949]
+}

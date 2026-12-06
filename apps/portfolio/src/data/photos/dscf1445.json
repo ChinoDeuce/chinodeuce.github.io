@@ -1,0 +1,324 @@
+{
+  "title": "Temple Hall Open",
+  "comment": null,
+  "id": 560,
+  "altText": null,
+  "notes": null,
+  "file": "DSCF1445.jpg",
+  "addedDate": "2026-11-15T21:24:15Z",
+  "camera": "Fujifilm X-T5",
+  "lens": "XF18-135mmF3.5-5.6R LM OIS WR",
+  "aperture": 4.2,
+  "exposure": "1/40",
+  "iso": 1250,
+  "focalLength": 27.9,
+  "gpsPosition": "37 deg 34' 24.86\" N, 126 deg 58' 54.43\" E",
+  "customGpsPosition": null,
+  "createDate": "2026:05:25 20:56:01",
+  "customCreateDate": null,
+  "placeName": "Jogyesa Temple",
+  "customCity": null,
+  "customState": null,
+  "customCountry": null,
+  "country": "South Korea",
+  "state": "Seoul",
+  "city": "Seoul",
+  "width": 6597,
+  "height": 3711,
+  "images": {
+    "full": "https://cdn.servenupphotos.net/photos/1c3bbc32beee-dscf1445.jpg",
+    "key": "photos/1c3bbc32beee-dscf1445.jpg",
+    "xlarge": "https://cdn.servenupphotos.net/photos/1c3bbc32beee-dscf1445-xlarge.webp?faces=mwicdx0t",
+    "large": "https://cdn.servenupphotos.net/photos/1c3bbc32beee-dscf1445-large.webp?faces=mwicdx0t",
+    "medium": "https://cdn.servenupphotos.net/photos/1c3bbc32beee-dscf1445-medium.webp?faces=mwicdx0t",
+    "small": "https://cdn.servenupphotos.net/photos/1c3bbc32beee-dscf1445-small.webp?faces=mwicdx0t",
+    "xsmall": "https://cdn.servenupphotos.net/photos/1c3bbc32beee-dscf1445-xsmall.webp?faces=mwicdx0t",
+    "preview": "https://cdn.servenupphotos.net/photos/1c3bbc32beee-dscf1445-preview.webp?faces=mwicdx0t",
+    "thumbnail": "https://cdn.servenupphotos.net/photos/1c3bbc32beee-dscf1445-thumbnail.webp?faces=mwicdx0t",
+    "thumbnailpreview": "https://cdn.servenupphotos.net/photos/1c3bbc32beee-dscf1445-thumbnailpreview.webp?faces=mwicdx0t",
+    "thumbnailcrop": {
+      "x": 1443,
+      "y": 0,
+      "size": 3711,
+      "outputSize": 500
+    }
+  },
+  "isSocialMediaEligible": false,
+  "websiteSpotlight": null,
+  "exifOriginals": {},
+  "manualAperture": false,
+  "noGps": false,
+  "spotlightZones": [],
+  "socialPosts": [],
+  "reEdit": null,
+  "perceptualHash": "07656c2d2e2e450d",
+  "colors": {
+    "average": {
+      "hex": "#3a2017",
+      "lab": {
+        "l": 15.56,
+        "a": 10.94,
+        "b": 11.8
+      },
+      "hcl": {
+        "h": 47.18,
+        "c": 16.09,
+        "l": 15.56
+      }
+    },
+    "buckets": [
+      {
+        "name": "red",
+        "hex": "#ff0000",
+        "share": 0.0901
+      },
+      {
+        "name": "orange",
+        "hex": "#ff8000",
+        "share": 0.1587
+      },
+      {
+        "name": "yellow",
+        "hex": "#ffff00",
+        "share": 0.0153
+      },
+      {
+        "name": "chartreuse",
+        "hex": "#80ff00",
+        "share": 0.0007
+      },
+      {
+        "name": "green",
+        "hex": "#00ff00",
+        "share": 0.0002
+      },
+      {
+        "name": "spring green",
+        "hex": "#00ff80",
+        "share": 0
+      },
+      {
+        "name": "cyan",
+        "hex": "#00ffff",
+        "share": 0.0002
+      },
+      {
+        "name": "azure",
+        "hex": "#0080ff",
+        "share": 0.0003
+      },
+      {
+        "name": "blue",
+        "hex": "#0000ff",
+        "share": 0.0005
+      },
+      {
+        "name": "violet",
+        "hex": "#8000ff",
+        "share": 0.0006
+      },
+      {
+        "name": "magenta",
+        "hex": "#ff00ff",
+        "share": 0.0006
+      },
+      {
+        "name": "rose",
+        "hex": "#ff0080",
+        "share": 0.0047
+      }
+    ],
+    "neutrals": {
+      "share": 0.7281,
+      "histogram": [
+        {
+          "from": 0,
+          "to": 5,
+          "hex": "#090909",
+          "share": 0.4996
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "hex": "#171717",
+          "share": 0.1109
+        },
+        {
+          "from": 10,
+          "to": 15,
+          "hex": "#212121",
+          "share": 0.0593
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "hex": "#2b2b2b",
+          "share": 0.0457
+        },
+        {
+          "from": 20,
+          "to": 25,
+          "hex": "#363636",
+          "share": 0.0026
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "hex": "#414141",
+          "share": 0.0015
+        },
+        {
+          "from": 30,
+          "to": 35,
+          "hex": "#4c4c4c",
+          "share": 0.0006
+        },
+        {
+          "from": 35,
+          "to": 40,
+          "hex": "#585858",
+          "share": 0.0012
+        },
+        {
+          "from": 40,
+          "to": 45,
+          "hex": "#646464",
+          "share": 0.0009
+        },
+        {
+          "from": 45,
+          "to": 50,
+          "hex": "#717171",
+          "share": 0.0006
+        },
+        {
+          "from": 50,
+          "to": 55,
+          "hex": "#7d7d7d",
+          "share": 0.0004
+        },
+        {
+          "from": 55,
+          "to": 60,
+          "hex": "#8a8a8a",
+          "share": 0.0008
+        },
+        {
+          "from": 60,
+          "to": 65,
+          "hex": "#979797",
+          "share": 0.0005
+        },
+        {
+          "from": 65,
+          "to": 70,
+          "hex": "#a4a4a4",
+          "share": 0.0004
+        },
+        {
+          "from": 70,
+          "to": 75,
+          "hex": "#b2b2b2",
+          "share": 0.0001
+        },
+        {
+          "from": 75,
+          "to": 80,
+          "hex": "#bfbfbf",
+          "share": 0.0001
+        },
+        {
+          "from": 80,
+          "to": 85,
+          "hex": "#cdcdcd",
+          "share": 0.0001
+        },
+        {
+          "from": 85,
+          "to": 90,
+          "hex": "#dbdbdb",
+          "share": 0.0004
+        },
+        {
+          "from": 90,
+          "to": 95,
+          "hex": "#e9e9e9",
+          "share": 0.0008
+        },
+        {
+          "from": 95,
+          "to": 100,
+          "hex": "#f8f8f8",
+          "share": 0.0015
+        }
+      ]
+    },
+    "lightness": 15.56,
+    "chroma": 17.14,
+    "peakChroma": 46.22,
+    "samples": 9900
+  },
+  "faces": [
+    {
+      "x": 4595,
+      "y": 3588,
+      "width": 106,
+      "height": 123,
+      "blocks": 8,
+      "shape": "circle",
+      "edge": "blocks"
+    },
+    {
+      "x": 6180,
+      "y": 2561,
+      "width": 81,
+      "height": 102,
+      "blocks": 8,
+      "shape": "circle",
+      "edge": "blocks"
+    },
+    {
+      "x": 6101,
+      "y": 2525,
+      "width": 66,
+      "height": 99,
+      "blocks": 8,
+      "shape": "circle",
+      "edge": "blocks"
+    },
+    {
+      "x": 6557,
+      "y": 2509,
+      "width": 40,
+      "height": 94,
+      "blocks": 8
+    },
+    {
+      "x": 6493,
+      "y": 3290,
+      "width": 88,
+      "height": 127,
+      "blocks": 8,
+      "shape": "circle",
+      "edge": "blocks"
+    },
+    {
+      "x": 5767,
+      "y": 3174,
+      "width": 44,
+      "height": 133,
+      "blocks": 8,
+      "shape": "circle",
+      "edge": "blocks"
+    },
+    {
+      "x": 5349,
+      "y": 3142,
+      "width": 76,
+      "height": 124,
+      "blocks": 8,
+      "shape": "circle",
+      "edge": "blocks"
+    }
+  ]
+}

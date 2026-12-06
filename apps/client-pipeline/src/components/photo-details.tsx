@@ -1,0 +1,332 @@
+import { type ComponentProps, type ReactNode } from "react";
+import Markdown, { type ExtraProps } from "react-markdown";
+import remarkBreaks from "remark-breaks";
+import { DetailsPhotoPreview } from "#components/details-photo-preview";
+import { CardTitleWithHint, Hint, LabeledHint } from "#components/field-hint";
+import { PhotoAltTextField } from "#components/photo-alt-text-field";
+import { PhotoCustomDate } from "#components/photo-custom-date";
+import { PhotoNotesField } from "#components/photo-notes-field";
+import { Card, CardContent } from "#components/ui/card";
+import { Input } from "#components/ui/input";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "#components/ui/tabs";
+import { Textarea } from "#components/ui/textarea";
+import { useUntitledDrafts } from "#utils/drafts";
+import { EmptyNote } from "@servenup/shared/components/empty-note";
+import { type PhotoPlace, savedPlaces } from "@servenup/shared/utils/place-entries";
+import { stringOf } from "@servenup/shared/utils/values";
+
+/** Spacing and list, link, code and quote styles for rendered Markdown, which Tailwind's reset strips. */
+export const MARKDOWN_CLASSES = [
+  "text-sm break-words [&>*:first-child]:mt-0 [&>*:last-child]:mb-0",
+  "[&_p]:my-2 [&_ul]:my-2 [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:my-2 [&_ol]:list-decimal [&_ol]:pl-5",
+  "[&_h1]:my-2 [&_h1]:text-lg [&_h1]:font-semibold [&_h2]:my-2 [&_h2]:font-semibold [&_h3]:my-2 [&_h3]:font-medium",
+  "[&_a]:underline [&_a]:underline-offset-4 [&_hr]:my-3",
+  "[&_code]:bg-muted [&_code]:rounded [&_code]:px-1 [&_code]:font-mono [&_pre]:bg-muted [&_pre]:my-2 [&_pre]:overflow-x-auto [&_pre]:rounded-md [&_pre]:p-3",
+  "[&_blockquote]:text-muted-foreground [&_blockquote]:my-2 [&_blockquote]:border-l-2 [&_blockquote]:pl-3",
+].join(" ");
+
+/** The photo's title, place name, custom city and country, and Markdown comment as typed; empty when there's none. */
+interface PhotoText {
+  title: string;
+  placeName: string;
+  customCity: string;
+  customState: string;
+  customCountry: string;
+  /** A GPS position written as "latitude, longitude", which the map uses instead of the EXIF one. */
+  customGpsPosition: string;
+  /** When the photo was taken, as exiftool writes dates, which the portfolio uses instead of the EXIF one. */
+  customCreateDate: string;
+  comment: string;
+  /** A short description of what the photo shows, which the portfolio gives its images for screen readers. */
+  altText: string;
+  /** The photographer-only notes, which the portfolio leaves out. */
+  notes: string;
+}
+
+/** The photo's text details, and where it was taken as places from PLACES.json. */
+export interface PhotoDetails extends PhotoText {
+  /** The photo's places, each with how the photo relates to it; a row being filled in has no ID yet. */
+  places: PhotoPlace[];
+  /** Whether the photo won't have a GPS position on purpose, such as a studio photo; saved as noGps. */
+  noGps: boolean;
+}
+
+/** No title, place name, custom city or country, or comment, which a new photo starts with. */
+const NO_TEXT: PhotoText = {
+  title: "",
+  placeName: "",
+  customCity: "",
+  customState: "",
+  customCountry: "",
+  customGpsPosition: "",
+  customCreateDate: "",
+  comment: "",
+  altText: "",
+  notes: "",
+};
+
+/** No details or places, which a new photo starts with. */
+export const NO_DETAILS: PhotoDetails = { ...NO_TEXT, places: [], noGps: false };
+
+/** The text fields of PhotoDetails, as the JSON names them. */
+export const TEXT_FIELDS = Object.keys(NO_TEXT) as (keyof PhotoText)[];
+
+/** The city, state and country read from the photo's EXIF, which the custom ones show instead of, and its GPS position and date. */
+export interface ExifPlace {
+  city: string | null;
+  /** The state, province or prefecture from the EXIF, between the city and the country. */
+  state: string | null;
+  country: string | null;
+  /** The GPS position from the EXIF, or null when it has none. */
+  gpsPosition: string | null;
+  /** When the EXIF says the photo was taken, or null when it doesn't say. */
+  createDate: string | null;
+}
+
+/** A file name without its extension, which the portfolio uses as the title of a photo without one. */
+export function fileStem(file: string): string {
+  return file.replace(/\.[^.]*$/, "");
+}
+
+/** The details saved in a photo's JSON, to start editing from. */
+export function savedDetails(data: Record<string, unknown>): PhotoDetails {
+  const texts = Object.fromEntries(TEXT_FIELDS.map((field) => [field, stringOf(data[field])]));
+  return {
+    ...(texts as unknown as PhotoText),
+    places: savedPlaces(data.places),
+    noGps: data.noGps === true,
+  };
+}
+
+/** The EXIF city, state, country, GPS position and date saved in a photo's JSON. */
+export function savedExifPlace(data: Record<string, unknown>): ExifPlace {
+  const field = (name: string) => stringOf(data[name]) || null;
+  return {
+    city: field("city"),
+    state: field("state"),
+    country: field("country"),
+    gpsPosition: field("gpsPosition"),
+    createDate: field("createDate"),
+  };
+}
+
+/**
+ * data with the title and comment, or null for ones left empty, as its first fields, and the place
+ * name, places and custom city and country where data has them (before the country, as new photo
+ * files list them), or else last.
+ */
+export function withDetails<T extends object>(data: T, details: PhotoDetails) {
+  const {
+    title: _title,
+    comment: _comment,
+    ...rest
+  } = data as T & {
+    title?: unknown;
+    comment?: unknown;
+  };
+  const saved = (field: keyof PhotoText) => details[field].trim() || null;
+  return {
+    title: saved("title"),
+    comment: saved("comment"),
+    ...rest,
+    // Setting a key the spread already added keeps it where it was.
+    placeName: saved("placeName"),
+    places: chosenPlaces(details.places),
+    customCity: saved("customCity"),
+    customState: saved("customState"),
+    customCountry: saved("customCountry"),
+    customGpsPosition: saved("customGpsPosition"),
+    noGps: details.noGps,
+    customCreateDate: saved("customCreateDate"),
+    altText: saved("altText"),
+    notes: saved("notes"),
+  };
+}
+
+/** The places with one chosen, as they're saved. */
+export function chosenPlaces(places: PhotoPlace[]): PhotoPlace[] {
+  return places.filter((place) => place.id);
+}
+
+/** A link in the comment's preview, opened in a new tab so the page and its work stay put. */
+function NewTabLink({ node: _node, ...props }: ComponentProps<"a"> & ExtraProps) {
+  return <a {...props} target="_blank" rel="noreferrer" />;
+}
+
+interface PhotoDetailsCardProps {
+  value: PhotoDetails;
+  onChange: (value: PhotoDetails) => void;
+  /** What the portfolio calls the photo without a title: its file name without the extension. */
+  fallbackTitle: string;
+  /** The city and country from the photo's EXIF, shown until custom ones are written. */
+  exifPlace: ExifPlace;
+  /** What happens to the details when they're saved, shown on hover beside the card's title. */
+  description: string;
+  /** Saving is underway or done, so changing them now would not change the file. */
+  disabled: boolean;
+  /** The photo's Small version, shown at the right of Title and Date taken when there is one. */
+  imageUrl?: string;
+}
+
+/**
+ * The photo's optional title on the portfolio, date taken and Markdown comment, saved as the JSON's
+ * "title", "customCreateDate", "comment", "altText" and the photographer-only "notes". Where it was
+ * taken is in PhotoLocationCard.
+ */
+export function PhotoDetailsCard({
+  value,
+  onChange,
+  fallbackTitle,
+  exifPlace,
+  description,
+  disabled,
+  imageUrl,
+}: PhotoDetailsCardProps) {
+  return (
+    <Card>
+      <CardTitleWithHint title="Title and comment" description={description} />
+      <CardContent className="flex flex-col gap-6">
+        <DetailsPhotoPreview
+          imageUrl={imageUrl}
+          alt={value.altText.trim() || value.title.trim() || fallbackTitle}
+        >
+          <TextField
+            id="photo-title"
+            label="Title"
+            placeholder={fallbackTitle}
+            hint={<TitleHint fallbackTitle={fallbackTitle} />}
+            value={value.title}
+            disabled={disabled}
+            onChange={(title) => onChange({ ...value, title })}
+          />
+          <PhotoCustomDate
+            value={value.customCreateDate}
+            exifDate={exifPlace.createDate}
+            fileStem={fallbackTitle}
+            disabled={disabled}
+            onChange={(customCreateDate) => onChange({ ...value, customCreateDate })}
+          />
+        </DetailsPhotoPreview>
+        <CommentField
+          value={value.comment}
+          disabled={disabled}
+          onChange={(comment) => onChange({ ...value, comment })}
+        />
+        <PhotoAltTextField
+          value={value.altText}
+          disabled={disabled}
+          onChange={(altText) => onChange({ ...value, altText })}
+        />
+        <PhotoNotesField
+          value={value.notes}
+          disabled={disabled}
+          onChange={(notes) => onChange({ ...value, notes })}
+        />
+      </CardContent>
+    </Card>
+  );
+}
+
+/**
+ * What the title is for, and what happens without one: the photo is a draft the portfolio doesn't
+ * show, or, with untitled photos included in Settings, it goes by its file name.
+ */
+function TitleHint({ fallbackTitle }: { fallbackTitle: string }) {
+  if (useUntitledDrafts()) {
+    return (
+      <>
+        What the portfolio calls the photo. Without one, the photo is a <strong>draft</strong>: its
+        JSON is saved, but Commit leaves it out of <code>ALLPHOTOS.json</code>, so the portfolio
+        doesn&apos;t show it. Its JSON file is named after the title too.
+      </>
+    );
+  }
+  return (
+    <>
+      What the portfolio calls the photo. Without one, it uses the file name,{" "}
+      <code>{fallbackTitle}</code>. Its JSON file is named after it too.
+    </>
+  );
+}
+
+interface FieldState {
+  value: string;
+  disabled: boolean;
+  onChange: (value: string) => void;
+}
+
+interface TextFieldProps extends FieldState {
+  id: string;
+  label: string;
+  placeholder: string;
+  /** What the field is for, shown on hover beside its label. */
+  hint: ReactNode;
+}
+
+/** A one-line text field with its label, and its hint on hover beside the label. */
+function TextField({ id, label, placeholder, hint, value, disabled, onChange }: TextFieldProps) {
+  return (
+    <LabeledHint id={id} label={label} hint={hint}>
+      <Input
+        id={id}
+        placeholder={placeholder}
+        value={value}
+        disabled={disabled}
+        aria-describedby={`${id}-hint`}
+        onChange={(event) => onChange(event.target.value)}
+      />
+    </LabeledHint>
+  );
+}
+
+interface CommentFieldProps {
+  value: string;
+  disabled: boolean;
+  onChange: (value: string) => void;
+}
+
+/** A Markdown note about the photo, with a tab to preview it rendered. */
+function CommentField({ value, disabled, onChange }: CommentFieldProps) {
+  return (
+    <div className="flex flex-col gap-2">
+      <div className="flex items-center gap-1.5">
+        <span id="photo-comment-label" className="text-sm font-medium">
+          Comment
+        </span>
+        <Hint label="About Comment" id="photo-comment-hint">
+          Written in Markdown.
+        </Hint>
+      </div>
+      <Tabs defaultValue="write">
+        <TabsList>
+          <TabsTrigger value="write">Write</TabsTrigger>
+          <TabsTrigger value="preview">Preview</TabsTrigger>
+        </TabsList>
+        <TabsContent value="write">
+          <Textarea
+            aria-labelledby="photo-comment-label"
+            aria-describedby="photo-comment-hint"
+            placeholder="What's the story behind this photo? **Markdown** works here."
+            className="max-h-96 min-h-28"
+            value={value}
+            disabled={disabled}
+            onChange={(event) => onChange(event.target.value)}
+          />
+        </TabsContent>
+        <TabsContent value="preview">
+          <div className="min-h-28 rounded-md border px-3 py-2">
+            {value.trim() ? (
+              <div className={MARKDOWN_CLASSES}>
+                <Markdown components={{ a: NewTabLink }} remarkPlugins={[remarkBreaks]}>
+                  {value}
+                </Markdown>
+              </div>
+            ) : (
+              <EmptyNote>Nothing to preview yet.</EmptyNote>
+            )}
+          </div>
+        </TabsContent>
+      </Tabs>
+    </div>
+  );
+}
