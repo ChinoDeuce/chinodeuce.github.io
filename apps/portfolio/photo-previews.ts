@@ -4,7 +4,7 @@ import type { Plugin } from "vite";
 
 /** The portfolio's address, which link previews need in full. */
 export const SITE_URL = "https://servenupphotos.net";
-export const SITE_NAME = "Serven Up Photos";
+export const SITE_NAME = "CDVisuals";
 /** The longest edge of the Medium version, the one link previews show. */
 const MEDIUM_EDGE = 1200;
 /** How much of a photo's comment a link preview's description keeps. */

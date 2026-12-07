@@ -53,7 +53,7 @@ test("finds areas by name with one Nominatim search, naming the pipeline", async
   assert.deepEqual(asked, [
     "http://osm/search?format=jsonv2&limit=8&polygon_geojson=1&polygon_threshold=0.0005&q=Osaka+Castle+Park",
   ]);
-  assert.match(agents[0]!, /^servenupphotos-pipeline/);
+  assert.match(agents[0]!, /^cdvisuals-pipeline/);
   assert.equal(found[0]?.osm, "R358674");
 });
 

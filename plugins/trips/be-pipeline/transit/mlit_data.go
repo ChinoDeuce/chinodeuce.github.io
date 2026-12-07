@@ -142,7 +142,7 @@ func fetchTo(ctx context.Context, client *http.Client, url string, w io.Writer, 
 	if err != nil {
 		return 0, err
 	}
-	req.Header.Set("User-Agent", "servenupphotos-pipeline")
+	req.Header.Set("User-Agent", "cdvisuals-pipeline")
 	p.connecting(url)
 	res, err := client.Do(req) //nolint:gosec // a download address from a setting or Geofabrik's index
 	if err != nil {

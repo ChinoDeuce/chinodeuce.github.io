@@ -164,7 +164,7 @@ func (c *Client) fetch(ctx context.Context, url string) (route, error) {
 	if err != nil {
 		return route{}, err
 	}
-	req.Header.Set("User-Agent", "servenupphotos-pipeline")
+	req.Header.Set("User-Agent", "cdvisuals-pipeline")
 	res, err := c.HTTP.Do(req)
 	if err != nil {
 		return route{}, err

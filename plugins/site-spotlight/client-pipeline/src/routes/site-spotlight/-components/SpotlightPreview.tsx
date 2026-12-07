@@ -144,7 +144,7 @@ function Front({ phone }: { phone: boolean }) {
           phone ? "px-5 py-3 text-4xl" : "px-8 py-4 text-6xl",
         )}
       >
-        Serven Up Photos
+        CDVisuals
       </p>
       <ul className={cn("mt-8 flex flex-wrap justify-center", phone ? "gap-2" : "gap-3")}>
         {VIEWS.map(({ label, icon: Icon }) => (

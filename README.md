@@ -1,4 +1,4 @@
-# servenupphotos
+# cdvisuals
 
 A photography portfolio and the admin tool that feeds it photos. The portfolio is a static site on GitHub Pages; the admin tool (the **pipeline**) runs on your own computer or a Raspberry Pi, puts photos in Cloudflare R2 and commits their data to this repository. There is no server to deploy or pay for.
 

@@ -25,7 +25,7 @@ export const DEFAULT_NOMINATIM_URL = "https://nominatim.openstreetmap.org";
 export const DEFAULT_WIKIDATA_URL = "https://www.wikidata.org";
 
 /** Names the pipeline to the servers, as their policies ask. */
-const USER_AGENT = "servenupphotos-pipeline (https://github.com/emilyeserven/servenupphotos)";
+const USER_AGENT = "cdvisuals-pipeline (https://github.com/emilyeserven/servenupphotos)";
 
 /** How long one request to a server may take. */
 const REQUEST_TIMEOUT_MS = 15_000;

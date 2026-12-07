@@ -45,7 +45,7 @@ function Homepage() {
             "inline-block rounded-xl px-5 py-3 text-4xl font-semibold tracking-tight text-balance sm:px-8 sm:py-4 sm:text-6xl",
           )}
         >
-          Serven Up Photos
+          CDVisuals
         </h1>
         {homepageViews.length > 0 && (
           <nav aria-label="Ways to explore" className="mt-8">

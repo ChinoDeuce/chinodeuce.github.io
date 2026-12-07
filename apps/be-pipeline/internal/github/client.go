@@ -101,7 +101,7 @@ func (c *Client) doURL(ctx context.Context, method, u, token string, in, out any
 	req.Header.Set("Accept", "application/vnd.github+json")
 	req.Header.Set("Authorization", "Bearer "+token)
 	req.Header.Set("X-GitHub-Api-Version", "2022-11-28")
-	req.Header.Set("User-Agent", "servenupphotos-pipeline")
+	req.Header.Set("User-Agent", "cdvisuals-pipeline")
 	if in != nil {
 		req.Header.Set("Content-Type", "application/json")
 	}
