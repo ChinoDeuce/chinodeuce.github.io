@@ -1,4 +1,4 @@
-# cdvisuals
+# servenupphotos
 
 A photography portfolio and the admin tool that feeds it photos. The portfolio is a static site on GitHub Pages; the admin tool (the **pipeline**) runs on your own computer or a Raspberry Pi, puts photos in Cloudflare R2 and commits their data to this repository. There is no server to deploy or pay for.
 
@@ -18,7 +18,7 @@ Accounts:
 
 On the computer that runs the pipeline:
 
-- **Docker** with the Compose plugin: [Docker Desktop](https://docs.docker.com/desktop/) on macOS and Windows, or Docker Engine on Linux and a Raspberry Pi. The pipeline runs in Docker, so nothing else is needed just to use it.
+- **Docker** with the Compose plugin: [Docker Desktop](https://docs.docker.com/desktop/) on macOS and Windows, or Docker Engine on Linux and a Raspberry Pi. The pipeline runs in Docker, so nothing else is needed just to use it. On Windows, set it up inside WSL 2 as [Windows setup](docs/windows-setup.md) describes.
 - **Git**, to clone the repository.
 
 Only for changing the code (see [Development](#development)):
@@ -100,7 +100,7 @@ cd <your-repo>
 
 ### 2. Start with empty photo data
 
-The committed data in `apps/portfolio/src/data/` starts empty: each kind's combined file is an empty list, which has to exist for the portfolio to build. If your clone has photo data in it, this empties it again:
+The committed data in `apps/portfolio/src/data/` is this site's own photos. Replace it with empty lists (each kind's combined file has to exist, even when it's empty, for the portfolio to build):
 
 ```sh
 find apps/portfolio/src/data -mindepth 2 -name '*.json' -delete
@@ -117,7 +117,7 @@ fs.writeFileSync(`${dir}/trips-lines/TRIPLINES.geo.json`, `{ "type": "FeatureCol
 git add -A && git commit -m "Start with empty photo data" && git push
 ```
 
-`scripts/data-kinds.json` lists every kind of data file, and `apps/portfolio/src/data/package.json` stays. If you've deleted the Trips plugin, leave out the two `trips-lines` lines. The screenshot fixtures read their own sample data in `scripts/fixtures/sample-data/`, so they don't need these files.
+`scripts/data-kinds.json` lists every kind of data file, and `apps/portfolio/src/data/package.json` stays. If you've deleted the Trips plugin, leave out the two `trips-lines` lines. A few unit tests read the committed genre and caption data, so `pnpm test` names them if you run it now; fix or delete those tests.
 
 ### 3. Choose your plugins (optional)
 
@@ -129,9 +129,8 @@ Not using an LLM? **Settings › LLM features** turns off every prompt, answer b
 
 These name this site and need your own values:
 
-- `apps/portfolio/index.html`: the `<title>`
+- The name shown on the site and in the browser tab: once the pipeline runs, set **Site name** in **Portfolio Appearance** ([Appearance](docs/portfolio-appearance.md#the-homepage)). Until then the site says "CDVisuals" (`apps/portfolio/src/utils/site-look.ts` and the `<title>` in `apps/portfolio/index.html`)
 - `apps/portfolio/photo-previews.ts`: `SITE_URL` and `SITE_NAME`, used in link previews
-- `apps/portfolio/src/components/site-home-link.tsx` and `apps/portfolio/src/routes/index.tsx`: the name shown on the site
 - `apps/client-pipeline/src/utils/quick-edit.ts` (`PORTFOLIO_ORIGIN`) and `apps/client-pipeline/src/utils/chrome-extension.ts` (`PORTFOLIO_HOSTS`): the portfolio's address, for the pipeline's Quick Edit and [Chrome extension](docs/chrome-extension.md)
 
 `grep -rn "servenupphotos.net" apps plugins shared --include=*.ts --include=*.tsx` finds the rest.
@@ -290,7 +289,7 @@ Changing a `package.json`, `pnpm-lock.yaml`, `go.mod` or `vite.config.ts` rebuil
 
 ### Screenshots
 
-`pnpm shot <portfolio|pipeline> <path>` starts the app's Vite dev server, opens the page in headless Chromium and saves a PNG in `screenshots/` (git-ignored). The pipeline's `/api` requests are answered from sample data in `scripts/screenshot-fixtures.mjs`, built from the sample photo data in `scripts/fixtures/sample-data/` plus one open **Add photo data** pull request, so no Go backend, R2 or GitHub is needed. Photos on the R2 CDN are drawn as placeholders and the map gets a plain background. Options are listed at the top of `scripts/screenshot.mjs`: `--mobile`, `--dark`, `--full`, `--out <dir>`, `--fixtures <file>` to change an answer, `--script <file>` to click around and take several, and `--live` to use the real BFF instead.
+`pnpm shot <portfolio|pipeline> <path>` starts the app's Vite dev server, opens the page in headless Chromium and saves a PNG in `screenshots/` (git-ignored). The pipeline's `/api` requests are answered from sample data in `scripts/screenshot-fixtures.mjs`, built from the committed portfolio data plus one open **Add photo data** pull request, so no Go backend, R2 or GitHub is needed. Photos on the R2 CDN are drawn as placeholders and the map gets a plain background. Options are listed at the top of `scripts/screenshot.mjs`: `--mobile`, `--dark`, `--full`, `--out <dir>`, `--fixtures <file>` to change an answer, `--script <file>` to click around and take several, and `--live` to use the real BFF instead.
 
 > **Frontend analogy:** it's Storybook for whole pages: the real components, fed canned API responses, so a page can be shown in any state without the services behind it.
 
@@ -372,7 +371,8 @@ The BFF gzips its JSON, scripts and styles, and tells browsers to keep the app's
 
 1. In Coolify, add a resource from this repository with the **Docker Compose** build pack and `/docker-compose.yml` as the Compose file.
 2. Under **Environment Variables**, set `PIPELINE_PORT` to a host port no other app on the Pi uses (it starts at `8080`, the default in `docker-compose.yml`, and Coolify keeps your value when the Compose file changes; [defaults](https://github.com/coollabsio/coolify-docs/blob/main/content/docs/applications/builds/docker-compose.mdx)).
-3. Leave the services' domains empty and deploy. Open `http://<pi-hostname>:<PIPELINE_PORT>`, such as the Pi's Tailscale name; the pipeline has no login, so keep that port on a private network like a tailnet.
+3. To serve the pipeline under a sub-path of a host your reverse proxy shares with other apps, such as `/photo-pipeline`, also set `BASE_URL` to it ([sub-path](docs/base-path.md)); leave it unset to serve it at the root.
+4. Leave the services' domains empty and deploy. Open `http://<pi-hostname>:<PIPELINE_PORT>`, such as the Pi's Tailscale name; the pipeline has no login, so keep that port on a private network like a tailnet.
 
 The `./apps/portfolio/src/data` folder mounted into `be-pipeline` starts empty under Coolify, which keeps relative bind folders in its own folder; the backend then downloads the photo data from GitHub instead. Settings stay on the `pipeline-data` volume across deploys.
 

@@ -4,6 +4,7 @@
   { "folder": "places", "all": "PLACES.json" },
   { "folder": "localizations", "all": "LOCALIZATIONS.json" },
   { "folder": "plugins", "all": "PLUGINS.json" },
+  { "folder": "appearance", "all": "APPEARANCE.json" },
   { "folder": "album-layouts", "all": "ALBUMLAYOUTS.json", "plugin": "album-layouts" },
   { "folder": "bio", "all": "ALLBIO.json", "plugin": "bio" },
   { "folder": "books", "all": "BOOKS.json", "plugin": "books" },
