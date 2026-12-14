@@ -3,5 +3,6 @@
   "name": "Automotive",
   "description": "",
   "parent": null,
-  "order": 1
+  "order": 1,
+  "photos": [970]
 }
