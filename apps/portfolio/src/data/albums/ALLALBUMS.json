@@ -1,9 +1,18 @@
 [
   {
+    "id": "automotive",
+    "name": "Automotive",
+    "description": "",
+    "parent": null,
+    "order": 1,
+    "photos": [970]
+  },
+  {
     "id": "test",
     "name": "Test",
     "description": "",
     "parent": null,
-    "photos": [967, 968]
+    "photos": [],
+    "order": 2
   }
 ]

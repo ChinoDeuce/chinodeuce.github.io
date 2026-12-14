@@ -1,20 +1,20 @@
 {
-  "id": 969,
-  "title": null,
+  "id": 970,
+  "title": "BMW M280i",
   "comment": null,
   "altText": null,
   "notes": null,
-  "file": "DSC04053.jpg",
-  "addedDate": null,
+  "file": "DSC03820.jpg",
+  "addedDate": "2026-12-14T20:36:12Z",
   "camera": "ILCE-6400",
   "lens": "18-50mm F2.8 DC DN | Contemporary 021",
-  "aperture": 7.1,
-  "exposure": "1/125",
+  "aperture": 5,
+  "exposure": "1/2000",
   "iso": 320,
-  "focalLength": 18,
+  "focalLength": 33.5,
   "gpsPosition": null,
   "customGpsPosition": null,
-  "createDate": "2026:09:22 15:48:41",
+  "createDate": "2026:09:05 14:55:38",
   "customCreateDate": null,
   "placeName": null,
   "customCity": null,
@@ -23,23 +23,23 @@
   "country": null,
   "state": null,
   "city": null,
-  "width": 6000,
-  "height": 4000,
+  "width": 5176,
+  "height": 3451,
   "images": {
-    "full": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/dd471adaec31-dsc04053.jpg",
-    "key": "photos/dd471adaec31-dsc04053.jpg",
-    "xlarge": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/dd471adaec31-dsc04053-xlarge.webp",
-    "large": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/dd471adaec31-dsc04053-large.webp",
-    "medium": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/dd471adaec31-dsc04053-medium.webp",
-    "small": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/dd471adaec31-dsc04053-small.webp",
-    "xsmall": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/dd471adaec31-dsc04053-xsmall.webp",
-    "preview": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/dd471adaec31-dsc04053-preview.webp",
-    "thumbnail": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/dd471adaec31-dsc04053-thumbnail.webp",
-    "thumbnailpreview": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/dd471adaec31-dsc04053-thumbnailpreview.webp",
+    "full": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/d8be9d1ab5f8-dsc03820.jpg",
+    "key": "photos/d8be9d1ab5f8-dsc03820.jpg",
+    "xlarge": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/d8be9d1ab5f8-dsc03820-xlarge.webp",
+    "large": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/d8be9d1ab5f8-dsc03820-large.webp",
+    "medium": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/d8be9d1ab5f8-dsc03820-medium.webp",
+    "small": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/d8be9d1ab5f8-dsc03820-small.webp",
+    "xsmall": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/d8be9d1ab5f8-dsc03820-xsmall.webp",
+    "preview": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/d8be9d1ab5f8-dsc03820-preview.webp",
+    "thumbnail": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/d8be9d1ab5f8-dsc03820-thumbnail.webp",
+    "thumbnailpreview": "https://pub-9f2b0a59552a4c70af5168ce9d5fa886.r2.dev/photos/d8be9d1ab5f8-dsc03820-thumbnailpreview.webp",
     "thumbnailcrop": {
-      "x": 1000,
+      "x": 727,
       "y": 0,
-      "size": 4000,
+      "size": 3451,
       "outputSize": 500
     }
   },
@@ -47,23 +47,23 @@
   "websiteSpotlight": null,
   "exifOriginals": {},
   "manualAperture": false,
-  "noGps": false,
+  "noGps": true,
   "spotlightZones": [],
   "socialPosts": [],
   "reEdit": null,
-  "perceptualHash": "fd634363ceee4cd3",
+  "perceptualHash": "773b1f7ec62d5ff9",
   "colors": {
     "average": {
-      "hex": "#746e68",
+      "hex": "#6b7986",
       "lab": {
-        "l": 46.66,
-        "a": 1.36,
-        "b": 3.78
+        "l": 50.25,
+        "a": -2.18,
+        "b": -8.72
       },
       "hcl": {
-        "h": 70.22,
-        "c": 4.01,
-        "l": 46.66
+        "h": 255.98,
+        "c": 8.99,
+        "l": 50.25
       }
     },
     "buckets": [
@@ -75,52 +75,52 @@
       {
         "name": "orange",
         "hex": "#ff8000",
-        "share": 0.0654
+        "share": 0.004
       },
       {
         "name": "yellow",
         "hex": "#ffff00",
-        "share": 0.0046
+        "share": 0.0001
       },
       {
         "name": "chartreuse",
         "hex": "#80ff00",
-        "share": 0.0009
+        "share": 0.0019
       },
       {
         "name": "green",
         "hex": "#00ff00",
-        "share": 0
+        "share": 0.0095
       },
       {
         "name": "spring green",
         "hex": "#00ff80",
-        "share": 0
+        "share": 0.0107
       },
       {
         "name": "cyan",
         "hex": "#00ffff",
-        "share": 0
+        "share": 0.0003
       },
       {
         "name": "azure",
         "hex": "#0080ff",
-        "share": 0.0001
+        "share": 0.2919
       },
       {
         "name": "blue",
         "hex": "#0000ff",
-        "share": 0.0001
+        "share": 0.0008
       },
       {
         "name": "violet",
         "hex": "#8000ff",
-        "share": 0
+        "share": 0.0001
       },
       {
         "name": "magenta",
         "hex": "#ff00ff",
-        "share": 0
+        "share": 0.0002
       },
       {
         "name": "rose",
@@ -129,133 +129,133 @@
       }
     ],
     "neutrals": {
-      "share": 0.9285,
+      "share": 0.68,
       "histogram": [
         {
           "from": 0,
           "to": 5,
           "hex": "#090909",
-          "share": 0.1482
+          "share": 0.0393
         },
         {
           "from": 5,
           "to": 10,
           "hex": "#171717",
-          "share": 0.0599
+          "share": 0.0742
         },
         {
           "from": 10,
           "to": 15,
           "hex": "#212121",
-          "share": 0.0574
+          "share": 0.0886
         },
         {
           "from": 15,
           "to": 20,
           "hex": "#2b2b2b",
-          "share": 0.0584
+          "share": 0.0886
         },
         {
           "from": 20,
           "to": 25,
           "hex": "#363636",
-          "share": 0.0508
+          "share": 0.0538
         },
         {
           "from": 25,
           "to": 30,
           "hex": "#414141",
-          "share": 0.034
+          "share": 0.0408
         },
         {
           "from": 30,
           "to": 35,
           "hex": "#4c4c4c",
-          "share": 0.0265
+          "share": 0.0353
         },
         {
           "from": 35,
           "to": 40,
           "hex": "#585858",
-          "share": 0.02
+          "share": 0.0247
         },
         {
           "from": 40,
           "to": 45,
           "hex": "#646464",
-          "share": 0.0125
+          "share": 0.0111
         },
         {
           "from": 45,
           "to": 50,
           "hex": "#717171",
-          "share": 0.0102
+          "share": 0.0052
         },
         {
           "from": 50,
           "to": 55,
           "hex": "#7d7d7d",
-          "share": 0.0092
+          "share": 0.0049
         },
         {
           "from": 55,
           "to": 60,
           "hex": "#8a8a8a",
-          "share": 0.0114
+          "share": 0.003
         },
         {
           "from": 60,
           "to": 65,
           "hex": "#979797",
-          "share": 0.0137
+          "share": 0.0037
         },
         {
           "from": 65,
           "to": 70,
           "hex": "#a4a4a4",
-          "share": 0.0495
+          "share": 0.0027
         },
         {
           "from": 70,
           "to": 75,
           "hex": "#b2b2b2",
-          "share": 0.1127
+          "share": 0.002
         },
         {
           "from": 75,
           "to": 80,
           "hex": "#bfbfbf",
-          "share": 0.0833
+          "share": 0.0007
         },
         {
           "from": 80,
           "to": 85,
           "hex": "#cdcdcd",
-          "share": 0.0417
+          "share": 0.006
         },
         {
           "from": 85,
           "to": 90,
           "hex": "#dbdbdb",
-          "share": 0.0413
+          "share": 0.1044
         },
         {
           "from": 90,
           "to": 95,
           "hex": "#e9e9e9",
-          "share": 0.0285
+          "share": 0.0875
         },
         {
           "from": 95,
           "to": 100,
           "hex": "#f8f8f8",
-          "share": 0.0593
+          "share": 0.0037
         }
       ]
     },
-    "lightness": 46.66,
-    "chroma": 4.65,
-    "peakChroma": 10.48,
-    "samples": 10086
+    "lightness": 50.25,
+    "chroma": 11.2,
+    "peakChroma": 18.58,
+    "samples": 9801
   }
 }
