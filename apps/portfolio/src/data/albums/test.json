@@ -3,5 +3,6 @@
   "name": "Test",
   "description": "",
   "parent": null,
-  "photos": []
+  "photos": [],
+  "order": 2
 }
